@@ -1,0 +1,27 @@
+name: verify_deployed_web_fix
+title: Verify a deployed web fix
+description: Verify a fix or update to a web page, game or Space on the live copy the user will open, with regression checks on the entries and branches the change touches, before reporting it done.
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-2790052b-fac2-3b98-e36d-00d7a6cc5202
+  - message:6721fce8-d170-4d0b-96bd-e063944168eb
+  - message:2cf05d2b-c8f3-4e14-8126-98aadd6c9ec2
+  - message:16e69e71-3426-42eb-8681-7f37caa2099d
+  - message:759340c6-bd3b-46d6-bf59-701e27e93a4f
+  - message:60c8726f-8d01-41d5-8fad-d97be7d46a77
+  - message:9b1df3df-ddd8-499d-bd5f-11e3819722c1
+  - message:assistant-msg-01a26c45-e93c-7a3d-bd7a-a00e6c90d4e5
+  - message:730d373e-8b50-4192-aced-467eee0148ff
+  - message:8e08b25a-821a-4a95-a480-a8fab07f4751
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, every reported web fix or update names what was tested on the live copy the user opens, and no fix reported as done is followed by the user showing the same behavior unchanged on that live copy. A fix that could not be exercised live is reported as untested rather than done.
+    window_days: 30
+  needs_review: false
+  rationale: "On 2026-12-12 a Christmas tree rotation fix was reported repaired and synced to GitHub Pages, and the user replied that it still did not rotate, then clarified the online copy did not rotate. The same day a game navigation change went through several reported updates while the user still saw a modal instead of a page, then said it still had not changed and asked for basic functions to be tested before deploying, and then asked that later changes consider the places they might affect. Local state, a push, an HTTP 200 and a correct title were repeatedly treated as proof, while the copy and behavior the user actually opened were not exercised. No shipped skill covers deployed web fix verification, so this skill adds that method. It recurred on 2026-12-13 when a synced dialog change shipped with its button text swallowed by malformed markup and the user asked whether it had passed testing, because the test had checked the dialog existed rather than reading its button text, and a settlement panel then showed an empty first line. The skill now requires reading rendered visible text, scanning for empty controls and blank rows, and enumerating similar scenes that share a template."
+  review_after: "2027-01-13T03:04:00+08:00"
+  reviewed_at: "2026-12-14T03:04:00+08:00"
