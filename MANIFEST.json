@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14 14:02 UTC",
- "file_count": 530,
- "total_bytes": 7423768,
+ "generated_at": "2026-12-14 15:17 UTC",
+ "file_count": 537,
+ "total_bytes": 7457993,
  "files": [
   {
    "path": "README.md",
-   "bytes": 4792,
-   "sha256": "908055c3252f61ae46b7349ae3a960d46120b75075a277619525446f6be4c62e"
+   "bytes": 5166,
+   "sha256": "1d61e624e954270998281cb63d46116a971a0814a9ff813b9ad4fa66c290b226"
   },
   {
    "path": "skills/clean_up_new_api_account/SKILL.md",
@@ -1842,6 +1842,41 @@
    "path": "skills/supabase-best-practices/references/security-rls-performance.md",
    "bytes": 1493,
    "sha256": "ee62c6e34468df8673d625291c1fcd7fb87041f122325eba224fc492cfe01bb3"
+  },
+  {
+   "path": "skills/systematic-debugging/SKILL.md",
+   "bytes": 10015,
+   "sha256": "c9166bdf8c76172ef2e4b229ee89cc5ab7a197916f0b49b17a0ede4df434f3db"
+  },
+  {
+   "path": "skills/systematic-debugging/condition-based-waiting-example.ts",
+   "bytes": 5054,
+   "sha256": "40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e"
+  },
+  {
+   "path": "skills/systematic-debugging/condition-based-waiting.md",
+   "bytes": 3522,
+   "sha256": "e8318032f57e4c93727f426a4a54c7ece688b5e5303061f8bf987d0c926918bd"
+  },
+  {
+   "path": "skills/systematic-debugging/defense-in-depth.md",
+   "bytes": 3828,
+   "sha256": "09859b8ddde6fc68802c82565308403f9e19dbd8014c9760be6160dcf25f6f41"
+  },
+  {
+   "path": "skills/systematic-debugging/find-polluter.sh",
+   "bytes": 1986,
+   "sha256": "dd7b8f13c4cc2a24b33ff87b18da9248f3e1c80a085c3316224f69ff0fa5c43c"
+  },
+  {
+   "path": "skills/systematic-debugging/root-cause-tracing.md",
+   "bytes": 5321,
+   "sha256": "75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8"
+  },
+  {
+   "path": "skills/verification-before-completion/SKILL.md",
+   "bytes": 4125,
+   "sha256": "ad6b5d6bababa3fbd7d244e37c7890a7d681bc32fbee56628dba029f1d1a4e16"
   },
   {
    "path": "skills/verify_deployed_web_fix/SKILL.md",

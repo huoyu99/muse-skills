@@ -3,7 +3,7 @@
 yu 的自定义技能库。新增、更新、修改技能后同步到这里；
 复活包只引用本仓库，不再重复打包技能。
 
-技能数：22（生成时间见 MANIFEST.json）
+技能数：24（生成时间见 MANIFEST.json）
 
 | 技能 | 文件数 | 大小 | 说明 |
 | --- | --- | --- | --- |
@@ -24,6 +24,8 @@ yu 的自定义技能库。新增、更新、修改技能后同步到这里；
 | [sprite-pipeline](skills/sprite-pipeline/) | 5 | 16 KB | Generate and normalize 2D sprite animations. Use when the user asks for full-strip generation from approved source frame |
 | [stripe-best-practices](skills/stripe-best-practices/) | 5 | 11 KB | Guides Stripe integration decisions — API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accou |
 | [supabase-best-practices](skills/supabase-best-practices/) | 36 | 57 KB | Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizin |
+| [systematic-debugging](skills/systematic-debugging/) | 6 | 29 KB | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes |
+| [verification-before-completion](skills/verification-before-completion/) | 1 | 4 KB | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verifi |
 | [verify_deployed_web_fix](skills/verify_deployed_web_fix/) | 2 | 7 KB |  |
 | [voice-clone-tts](skills/voice-clone-tts/) | 5 | 18 KB | Clone a voice from a short reference clip and speak any text with it, using VoxCPM2 through the free public OpenBMB demo |
 | [web-game-foundations](skills/web-game-foundations/) | 1 | 5 KB | Set browser-game architecture before implementation. Use when the user needs engine choice, simulation and render bounda |
