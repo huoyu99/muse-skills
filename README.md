@@ -1,0 +1,36 @@
+# Muse Skill 库
+
+yu 的自定义技能库。新增、更新、修改技能后同步到这里；
+复活包只引用本仓库，不再重复打包技能。
+
+技能数：20（生成时间见 MANIFEST.json）
+
+| 技能 | 文件数 | 大小 | 说明 |
+| --- | --- | --- | --- |
+| [clean_up_new_api_account](skills/clean_up_new_api_account/) | 2 | 5 KB |  |
+| [defect-discovery](skills/defect-discovery/) | 2 | 68 KB | Systematic latent-defect discovery in existing code (Phase 1 derivation). Use when yu asks for a code audit, full audit, |
+| [defect-fixing-verification-loop](skills/defect-fixing-verification-loop/) | 2 | 44 KB | Defect fixing and verification loop (Phases 2-4 preparation, fixing, final check). Use after defect-discovery produces a |
+| [douyin-open-cli](skills/douyin-open-cli/) | 5 | 31 KB | 使用 douyin-open-cli 完成抖音开放平台扫码授权、作品列表与文本查询、收藏作品查询，以及 CLI 帮助和版本管理；不用于抖音内部研发平台或任意第三方 CLI。 |
+| [frontend-app-builder](skills/frontend-app-builder/) | 2 | 50 KB | Use for new frontend applications, dashboards, games, creative websites, hero sections, and visually driven UI from scra |
+| [frontend-testing-debugging](skills/frontend-testing-debugging/) | 1 | 8 KB | 前端测试与调试：本地 dev server、UI 回归、交互 bug、控制台报错、响应式布局、视觉 QA。Use when testing or debugging rendered frontend apps. |
+| [game-playtest](skills/game-playtest/) | 2 | 5 KB | Run browser-game playtests and frontend QA. Use when the user asks for smoke tests, screenshot-based verification, brows |
+| [game-ui-frontend](skills/game-ui-frontend/) | 2 | 9 KB | Design UI surfaces for browser games. Use when the user asks for HUDs, menus, overlays, responsive layouts, or visual di |
+| [identify_unknown_recording](skills/identify_unknown_recording/) | 2 | 4 KB |  |
+| [last30days](skills/last30days/) | 196 | 5376 KB | Research the last 30 days; doctor diagnoses broken sources. |
+| [muse-active-learning](skills/muse-active-learning/) | 2 | 4 KB | Muse 在任务卡住、结果不符，或准备降低标准、说做不到、请用户付费或补充信息时使用。先判断问题，技术问题先查记忆，缺少适用方法时按需搜索。纯技术路线先做后报；涉及花钱、新增权限、对外发言、删除或登录授权时才先经用户确认。验收满意后记录有效 |
+| [react-best-practices](skills/react-best-practices/) | 69 | 108 KB | React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, r |
+| [scrapling-official](skills/scrapling-official/) | 25 | 285 KB | Scrape web pages using Scrapling with HTTP requests, stealth browsers, JavaScript rendering, browser actions, API respon |
+| [shadcn-best-practices](skills/shadcn-best-practices/) | 9 | 61 KB | Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI. Provides proje |
+| [sprite-pipeline](skills/sprite-pipeline/) | 5 | 16 KB | Generate and normalize 2D sprite animations. Use when the user asks for full-strip generation from approved source frame |
+| [stripe-best-practices](skills/stripe-best-practices/) | 5 | 11 KB | Guides Stripe integration decisions — API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accou |
+| [supabase-best-practices](skills/supabase-best-practices/) | 36 | 57 KB | Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizin |
+| [verify_deployed_web_fix](skills/verify_deployed_web_fix/) | 2 | 7 KB |  |
+| [voice-clone-tts](skills/voice-clone-tts/) | 5 | 18 KB | Clone a voice from a short reference clip and speak any text with it, using VoxCPM2 through the free public OpenBMB demo |
+| [web-game-foundations](skills/web-game-foundations/) | 1 | 5 KB | Set browser-game architecture before implementation. Use when the user needs engine choice, simulation and render bounda |
+
+## 使用
+
+把 `skills/` 下的技能目录放回 `~/workspace/custom-skills/` 即可。
+只含文本文件；venv、node_modules、vendor、模型和二进制不在库里，
+按各技能 SKILL.md 重装运行环境。删除技能时先在本索引标注废弃，
+再逐个删除仓库文件（推送接口不支持批量删除）。

@@ -1,0 +1,25 @@
+name: clean_up_new_api_account
+title: Clean up a new API account
+description: Finish registering a new API account by inventorying every key signup created, closing one-time secret dialogs, and revoking spare keys with approval before reporting setup done.
+category: "Work and knowledge"
+include_in_prompt: false
+amends:
+  skill: custom_connector_setup
+  reviewed_revision: be99489c3fa615c774315d25dc7abfe05296e2df1dda86c89dc7f328abf9e5f9
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-01a26f3c-0d45-77e6-a651-5ba6334d1931
+  - message:assistant-msg-765737d8-7531-499e-16dc-3a3059d976a0
+  - message:85bebc02-9036-49c9-9bed-59190a65b401
+  - message:assistant-msg-73a11414-cee5-5e82-989a-1d5fbb63b8a8
+  - message:assistant-msg-59f820c1-b5f4-e4ca-bc7d-290166e6bf9b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, every new API account registration or key replacement ends with a full key inventory, spare live keys raised for approval in the setup report, one-time secret dialogs verified closed before any claim that pages are closed, and the key in use re-verified after any cleanup.
+    window_days: 30
+  needs_review: false
+  rationale: "On 2026-12-13 three free API services were registered and verified, and setup was reported done with pages closed. Muse then had to correct itself: a dialog showing a full key was still open in the user's browser, and two auto-created spare keys were still live on two of the accounts. During the approved cleanup a third spare onboarding key turned up that the earlier inventory had missed. The base custom_connector_setup skill covers connecting a credential and verifying a first call, but never covers inventorying keys signup auto-created, closing one-time secret dialogs, or verifying pages are actually closed, so this amendment adds only that correction."
+  review_after: "2027-01-13T03:04:00+08:00"
+  reviewed_at: "2026-12-14T03:04:00+08:00"

@@ -1,0 +1,25 @@
+name: identify_unknown_recording
+title: Identify an unknown recording
+description: Identify background music or an unknown recording from a clip, starting from any show, episode or source the user names and checking unreleased in-show tracks before concluding it does not exist.
+category: "Media"
+include_in_prompt: false
+amends:
+  skill: music_discovery
+  reviewed_revision: f603ec52cd0b9d93b520daca4a0b1f8c63e3276bd2a9cc2d28eb161e4bc486f1
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-01a267e4-8404-7047-8da9-63273cd9c3e6
+  - message:e7e3293a-d91b-4907-a8e6-63e0ab36e3f5
+  - message:assistant-msg-01a267e6-7f61-7ce7-807c-9b80a229c6e8
+  - message:c05d027f-b79c-430b-ab5a-3e355f3abc44
+  - message:assistant-msg-01a267ef-4eea-7f0f-a12a-26b44c006466
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, every unknown recording identification that names a source checks that source and its unreleased or in-show tracks before any conclusion about origin, and no identification concludes a track is AI generated or nonexistent from a failed lyric, catalog or soundtrack search alone.
+    window_days: 30
+  needs_review: false
+  rationale: "On 2026-12-12 the user asked what background music in a clip was. Muse searched the lyrics, found no released song and concluded it was probably AI generated. The user corrected that it was an insert song from a named show, and Muse checked only the released soundtrack and again concluded the clip was AI generated. The user corrected again with the episode and placement, and only then did Muse find the track was an unreleased in-show song performed by a character. The base music_discovery skill covers finding a known recording in a catalog and never covers identifying an unknown one from a named source, so this amendment adds only that correction."
+  review_after: "2027-01-12T05:03:00+08:00"
+  reviewed_at: "2026-12-13T05:03:00+08:00"
