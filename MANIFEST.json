@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14 07:46 UTC",
- "file_count": 376,
- "total_bytes": 6324416,
+ "generated_at": "2026-12-14 11:45 UTC",
+ "file_count": 528,
+ "total_bytes": 7419909,
  "files": [
   {
    "path": "README.md",
-   "bytes": 4385,
-   "sha256": "64aa5113d1b634f02f98b2da1a43e1f766fb1cc8aa6695c14c30d4d18d1ba56c"
+   "bytes": 4737,
+   "sha256": "e49c4c0fc8638f0fbb89bb42273e72966a3226f092f7b2490644602313ac3146"
   },
   {
    "path": "skills/clean_up_new_api_account/SKILL.md",
@@ -1882,6 +1882,766 @@
    "path": "skills/web-game-foundations/SKILL.md",
    "bytes": 5004,
    "sha256": "c447a063e1e96b30f640e557b0295bf985988fdf5b901647ff65779195089768"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/.claude-plugin/marketplace.json",
+   "bytes": 494,
+   "sha256": "bb37732c1b373331f0c4183e1dee970dbf180b1c5f89e052553468874e66087e"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/.claude-plugin/plugin.json",
+   "bytes": 518,
+   "sha256": "6ad26da15be6dc4ef262fc227a69bd5e16139412f42588651d1e5e2fbbe05623"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/README.md",
+   "bytes": 12012,
+   "sha256": "bc172b3b3a8401c907a7368f478a80cd85944fa4f4d03aa5e760d27cb5c41eb0"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/SKILL.md",
+   "bytes": 16579,
+   "sha256": "af76ecd1a8bf9e096ca0d99196267e4cc761f4b292b1afdb0f616d4622ed24c5"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/references/audio.md",
+   "bytes": 6887,
+   "sha256": "b2aa009b6600b0702054b1e460b9d13d0d51811fe96cd15323933fe333f2255a"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/references/breakdown.md",
+   "bytes": 4669,
+   "sha256": "6adae23a32f4d9c25cbe2ee2de37b9113ea45655b8ae3039230aebf3ab91d84b"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/references/compliance.md",
+   "bytes": 2640,
+   "sha256": "ebabd154dd7bfa77a2524922d9da34021f382db2033510fc8e8852e93bc8ea64"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/references/motion-vocab.md",
+   "bytes": 15193,
+   "sha256": "1e17b2e18795f4cdd9377aa379d13db285b7fc9e6834a127f481aa0ed29768f6"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/references/motion.md",
+   "bytes": 4435,
+   "sha256": "c9e4ae562418eea3a5496d21d576227b7ccf6091e204e669716954f23bf58da9"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/references/overview.md",
+   "bytes": 6962,
+   "sha256": "71c20075bc568a3c0b08f674d42c2e912fef4e0e20ebf701dc7fef6a36366bcc"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/references/pitfalls.md",
+   "bytes": 3180,
+   "sha256": "745f28e9c21ed0beb2a95961a3971e2aa368752809aeb30c1d964f8570e9174b"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/references/qa.md",
+   "bytes": 3299,
+   "sha256": "d8137b5c8fc80bb4ace537d7065ef7ba589c56a0d141ac036ad1413f4adcf4cf"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/references/script.md",
+   "bytes": 4882,
+   "sha256": "8353cfe0254622990e0bb7f3b106fd579b3e045846d625d38f868c15e20f1d62"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/references/visual.md",
+   "bytes": 7240,
+   "sha256": "82a4e5b56e0a82c2c1b83819dfd8c51afdcbaeef5ad282a933f2bba2fe7c3441"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/references/voice.md",
+   "bytes": 4076,
+   "sha256": "9ebc54a577c04f3dc6f1edf221e11f450a9331e0a50294ca5655ad7db6dfcd47"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/references/workflow.md",
+   "bytes": 5454,
+   "sha256": "d864414b12d24f6ea1aa8feba193b1b5523752971a8a498fa83e3abca8e1c32c"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/bands.py",
+   "bytes": 3229,
+   "sha256": "4261600d795add8d0d93afc384ea29a7eb6149929c602d90439b6d53cc1ff671"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/breakdown.py",
+   "bytes": 9634,
+   "sha256": "2e1d8f569c49e7db8c8caf59ff22d19ebffd01ba0cb7e1b950386f2d201f54db"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/cues.py",
+   "bytes": 17022,
+   "sha256": "af76ec1da15037e50416dff8f7dca89fe4e5dcb2a95f4537f7bc5629c05ff71a"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/data/compose.example.json",
+   "bytes": 1574,
+   "sha256": "1095a529d48e661e35394c731a45597b8c7bd2207f6d1cbc44b4086effab5b9e"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/data/music_plan.example.json",
+   "bytes": 1521,
+   "sha256": "d7ddb77014d3575347ab8579c84a52b80292f15bd6d2cdb788d096680e3c2dbd"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/data/sfx_catalog.json",
+   "bytes": 10751,
+   "sha256": "8568b0feaa7639ca733689275c338f8838ebc927902e3f5fd228b550d18bdb1a"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/data/sfx_prompts.json",
+   "bytes": 11513,
+   "sha256": "cbe6d9647c9234027228e8ad5721905906d37876b858850a9a54eb4bb61bd439"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/data/structure.example.json",
+   "bytes": 1761,
+   "sha256": "4f07cd5a47978458e7e1f6bf054deafb69de58ca4f5fbc318c45d189c8922a27"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/doctor.sh",
+   "bytes": 9303,
+   "sha256": "d8153948e7538fd9963b8e61228d425aea52a0b300fdd8494a77b8ce315bd8f8"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/duration.py",
+   "bytes": 9183,
+   "sha256": "af73bffb8b58916b0e4b1f7fff90271b34fc685f4ab91b0f9e7d611008b2bb4e"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/en_check.py",
+   "bytes": 9997,
+   "sha256": "7ff783cc0707a182b5830d7b1d3bdc45fe3e8ab0bb3ef6c44503cd2d2f0e88da"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/eval_events.py",
+   "bytes": 16304,
+   "sha256": "d0a9621ee68635f1117c107e01a38c9fb58a7eb4aaf301ddc23d54faf603fa05"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/fetch_ref.py",
+   "bytes": 5388,
+   "sha256": "66e3544e8d6b2f10d536fbb0d01dd873bed21522e976b1cdffe34394a2c3e208"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/flicker_scan.py",
+   "bytes": 5591,
+   "sha256": "efac7f8afbd4e94bc2767a18c6049203b09ba991d12ead0728ba5f3948e033ca"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/loudnorm.py",
+   "bytes": 3586,
+   "sha256": "cd216ab429d1fd48de8c57a04fed5f88d5da04c38bb99a47ed3119c72a024efe"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/mix.py",
+   "bytes": 42651,
+   "sha256": "55553843f7ea48584429fbd7b6f425ff7780db9d8e7c60b9516db6e26a5f9d54"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/music_gen.py",
+   "bytes": 2782,
+   "sha256": "6c27c1e99dcea9d28d1e2c9920ec67f775a73dcc60200c0cc1ac0316352f5c0c"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/qr_scan.py",
+   "bytes": 11862,
+   "sha256": "b1dce4e3edd88d28f06a25f794258bf863619e240f3090061cb43f24a47daced"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/queue.sh",
+   "bytes": 7608,
+   "sha256": "2897ea9bc01c99f633780535e094e3843ded21d9cf3a96f65e2e6f1d934a38bd"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/render.sh",
+   "bytes": 5542,
+   "sha256": "a90a344553ea87c5e0e519d58f13d46625baf8eef2cb3c69c7836263f3909df0"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/review/boards.py",
+   "bytes": 13107,
+   "sha256": "55b172e4afaf5878a0ceda03814a0cca09d9b74a9f25319dbe7041e61e19d0ab"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/review/build_review.py",
+   "bytes": 41033,
+   "sha256": "fabbe813a3cf7299d84203d66a993f0dcae4ec2570a563b2e6d8c22696c23bc3"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/review/local_page.py",
+   "bytes": 12262,
+   "sha256": "d3fc07ea61f8d9c0d35451d026878f96bf749d7c92a60b132e5b9eaffd14c5c4"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/review/player.html",
+   "bytes": 36722,
+   "sha256": "2dd8f22fab98cf0b5cf6065dbc493c48414afa89d42da939b5e96e21a47dd99f"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/review/serve_local.py",
+   "bytes": 14187,
+   "sha256": "dd2bad632603f61529182c915a599795f8b742474f1a203e3f4bc29e4149d515"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/review/take_picker.py",
+   "bytes": 15007,
+   "sha256": "0249154bc52a8babab4a0654c8f4109f3fac1f7417581c306655f8274ad0e0c1"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/review/template.html",
+   "bytes": 45610,
+   "sha256": "28ec7491ba88c1a5336f7aca6f73a68bc01eb6912e3539e312f9ff32eaf9848a"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/sfx_gen.py",
+   "bytes": 5390,
+   "sha256": "68b0023260108da71082ab64222a40b4a3037eb899d42125ad33942a340b4c63"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/sfx_prep.py",
+   "bytes": 12040,
+   "sha256": "1300a51115a9c80f5171244ca3ca7b9652bb1814fd3f8008d1280ad101b64218"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/sfx_probe.py",
+   "bytes": 5358,
+   "sha256": "532122cd2197d8472bc4f06859f067162fb2191af88cdd799c257182f18ef57b"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/sheet.py",
+   "bytes": 4967,
+   "sha256": "0ce43eefe4b522a14aaede39c5f88f0436e9f2865c7c5f896e316fb7a629f064"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/splice.py",
+   "bytes": 9153,
+   "sha256": "b52eae70239ffafcc96950599a2f59a6b34d1bab4134c0535273ed857b289790"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/static_talk_scan.py",
+   "bytes": 6394,
+   "sha256": "e07345b22cb928f2a4003a446377ad0073bd90e8273562ba940df32b80ff7b50"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/synth_sfx.py",
+   "bytes": 9143,
+   "sha256": "551c8f54e9a710b92100a83aca5aace45592a46058ca041e26b59bcfb1970460"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/timeline.py",
+   "bytes": 13176,
+   "sha256": "a9e2921b98258ad91755590f44851a94cfafae62af585eca4e7fb0c9e234b866"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/tone_check.py",
+   "bytes": 8896,
+   "sha256": "0f9120466a7896ae53a139414a695d3d017de76f76b442cc526a2db2e4f6b9ee"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/transcribe.py",
+   "bytes": 13507,
+   "sha256": "c7f6212bd2fd513a41eebe0852212984c8e1c12b9b59420380c32d77ef2f116e"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/scripts/tts.py",
+   "bytes": 19665,
+   "sha256": "1f735140d78d8b82e300b513750e585db6dc2a37f47558fbbf21f5dbee499a01"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/README.md",
+   "bytes": 9319,
+   "sha256": "1b1d95c5e26ce930bb6fb3f288abad4cedbaa480016fc47210a0ef5bec30ec19"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/package-lock.json",
+   "bytes": 162752,
+   "sha256": "e87eac56f2068d85a29cd9ebf4a75a7e294504c239b4d9a2dcd1556b3d2ab137"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/package.json",
+   "bytes": 850,
+   "sha256": "fb435efd511704337e1080ad9ab2a08f24d3211715dfc58049656fe5a37e61e2"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/demo/README.md",
+   "bytes": 466,
+   "sha256": "2cf05a1db0eebb8e5c4d6707c19827dec0017b0b7764de822fa79ebfdb9fc63c"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/BebasNeue/OFL.txt",
+   "bytes": 4337,
+   "sha256": "72082f6cb4d04be2ecf7cc7d9e1e7d73787f0af8a5a278a47cade70c16b78341"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/D-DIN/COPYING.txt",
+   "bytes": 4624,
+   "sha256": "59e505e11e6da3ac3020eb6b4163f4d0382524183db660bf52a08234c764b2e5"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/D-DIN/OFL-1.1.txt",
+   "bytes": 4624,
+   "sha256": "59e505e11e6da3ac3020eb6b4163f4d0382524183db660bf52a08234c764b2e5"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/DMSans/OFL.txt",
+   "bytes": 4482,
+   "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/EBGaramond/OFL.txt",
+   "bytes": 4398,
+   "sha256": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/HerrVonMuellerhoff/OFL.txt",
+   "bytes": 4410,
+   "sha256": "50265d2b41f8ad2dd350532d2286509aa694021b4aa0490b06f0068e4ed78c27"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/Inter/OFL.txt",
+   "bytes": 4377,
+   "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/JetBrainsMono/OFL.txt",
+   "bytes": 4399,
+   "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/LibreBaskerville/OFL.txt",
+   "bytes": 4542,
+   "sha256": "3624eddd4c8f8a908130a417ae7cd089c9da69899c4e0ca1a5217d0a6fae16fd"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/MrDeHaviland/OFL.txt",
+   "bytes": 4404,
+   "sha256": "c3bfad2900a83f571d5c984d490d51c56aef14806c28dde38125593e1e71daca"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/NotoSansSC/OFL.txt",
+   "bytes": 4388,
+   "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/NotoSerif/OFL.txt",
+   "bytes": 4396,
+   "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/NotoSerifSC/OFL.txt",
+   "bytes": 4350,
+   "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/PTSerif/OFL.txt",
+   "bytes": 4434,
+   "sha256": "ddf311c28ddf5a5ad9747649837346b67bed9d356789c3072bb27dbce49e514d"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/PermanentMarker/LICENSE.txt",
+   "bytes": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/PlayfairDisplay/OFL.txt",
+   "bytes": 4449,
+   "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/README.md",
+   "bytes": 1476,
+   "sha256": "75bff7e0c183ea7a5bea0ba7f8366289aa4a07c35db2a30ec4791912c7ffcea3"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/SmileySans/LICENSE.txt",
+   "bytes": 4422,
+   "sha256": "9401f4050f1b66c26b6ccdc8b0e14a3c1cc37aac122eda84386f25854a9bec72"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/TeXGyreAdventor/GUST-FONT-LICENSE.txt",
+   "bytes": 1456,
+   "sha256": "2bd69affc3da00715116f713f57eab9707e96daf3562ad0215987b15b9c16f73"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/fonts/Tinos/LICENSE.txt",
+   "bytes": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/props/SOURCES.md",
+   "bytes": 24269,
+   "sha256": "0cc9f0a76845b23936a8410a49cf34d713d906b1db9b7049df6c421350d05e78"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/sfx/README.md",
+   "bytes": 9183,
+   "sha256": "0e3297436dd1ad8ab5c587a27fdd925bd843539bf14e147e2dac86c6a17e1d9b"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/public/library/textures/SOURCES.md",
+   "bytes": 1308,
+   "sha256": "6855087d885f96d487410752091e7147818eb71e144d12536680712cb6ccd228"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/remotion.config.ts",
+   "bytes": 424,
+   "sha256": "90e31584fc09819f6f9cfe626499f10f6408fa8102fc10f10abf9b4ac8f3c893"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/data.ts",
+   "bytes": 2657,
+   "sha256": "36ad5dc86bdf3353efff92f92d288865d5442f53b64b7e1ddfe34951c5ef4197"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/demo/index.ts",
+   "bytes": 1196,
+   "sha256": "98cd331d44629fa7ca95f84cd663d887b8ea2950a9de7b7dd422182e5a80d29d"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/index.ts",
+   "bytes": 256,
+   "sha256": "e9994e3d5943d053304e18d5f91dbc300a64a2b93b147888203299d7b5cf7d7a"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/kit/fonts.ts",
+   "bytes": 2676,
+   "sha256": "d2be783263824038b67a6fe343c081475aec32a6e90995d818bea0353f96e93a"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/app-wall/README.md",
+   "bytes": 3951,
+   "sha256": "95212543252816a00cabcccc5b3d0b2f20d3ae3b8f751a0b11dc65f265ed5ea6"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/article-zoom/README.md",
+   "bytes": 402,
+   "sha256": "0be27f4a2c0bb51a2fa1559d066251f96db4bc08fdaeec780e3ff33010077506"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/block-sweep/README.md",
+   "bytes": 5095,
+   "sha256": "ec8fa6bfc903fc733b518c97c5d69050bc03ac58b8845a92f7f2392badad17e9"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/blueprint-kit/README.md",
+   "bytes": 19028,
+   "sha256": "fdfea9525762b3379baba81556e31afe6dad96448d72fc0b95f3b2cd004e45a3"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/blueprint-kit/index.ts",
+   "bytes": 595,
+   "sha256": "5c61177c8eae340be2d5bbf2e9c41e8601bc91bc6152962c19a873479e042ca6"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/blueprint-kit/math.ts",
+   "bytes": 3051,
+   "sha256": "0cbb109b9c9e985498b675a6c286fa71035414aa291be5fcc0fcccee1ca5fee5"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/blueprint-kit/timeline.ts",
+   "bytes": 3123,
+   "sha256": "3d30f0803e2643de90c8b3c93c5ab49690948d1c44c8de8137aa1f013c324ae2"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/chapter-card/README.md",
+   "bytes": 5178,
+   "sha256": "6265b670ce9eb6b09b69f216da3251da34bec40a2f95d884a70cea3e0e2ae5df"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/chapter-tag/README.md",
+   "bytes": 1242,
+   "sha256": "a9baf7e9c70158fd72f9eb3a886b1e231ebcddf96fb6eb7f5ec1872add7e4a55"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/chapter-title-3d/README.md",
+   "bytes": 1402,
+   "sha256": "4fd83f45331d05055ebc1dc48fef4f70d0ab3a43b88f55d1fb5d329996187db8"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/chart-draw-glow/README.md",
+   "bytes": 1525,
+   "sha256": "12e471aab4575fd161f5bca493913d1a94e0d8d015725cc284b901303bbde2ec"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/chat-card/ChatCard-README.md",
+   "bytes": 920,
+   "sha256": "863abf31e4a94ff1f155dc903dfcbfb3ad206eafcc1dce1d9c39d5d4f0a25646"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/chat-window/README.md",
+   "bytes": 5198,
+   "sha256": "bcf1d2a6692e66ee18725312137f967d99627834011da20e640f83c946064953"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/concrete-gallery/README.md",
+   "bytes": 6934,
+   "sha256": "430ef29cef0a5fc174eac284ddcaad3e085f5a40743e027b39f4cfb9e1faee2d"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/corner-label/README.md",
+   "bytes": 2953,
+   "sha256": "8c8eb2adb65473d5f452dd2716e698a637a5b4c4c61fdb1972f5a87508f858a8"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/cover-kit/README.md",
+   "bytes": 1954,
+   "sha256": "41f20c1fee502a5448b505e5828e609976866b95589e8035878a842bf732fea5"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/desktop-ui-kit/README.md",
+   "bytes": 8715,
+   "sha256": "b7e94ed0ce56525d5693094f0c09bc0591c9361966aab8623aa3f80992156e3b"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/donut-3d-assemble/README.md",
+   "bytes": 1458,
+   "sha256": "9523ec82e2e2213298d87ed6006c0bc7cb56721f113e567715a57e59417e70ec"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/editorial-typekit/README.md",
+   "bytes": 3984,
+   "sha256": "0b72d6a53b281f219b165e3b4a729181bd389a7f28ddda67baeb094a24b64692"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/editorial-typekit/fonts.ts",
+   "bytes": 1817,
+   "sha256": "d8c7cea574e98815edd8b22d6047b43b13086f7ec340077d17e85f50254bda6f"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/editorial-typekit/index.ts",
+   "bytes": 251,
+   "sha256": "d4a1c5049eed23a7911c9606d58f8258922d573413bc3b348e83c90c6f8d4d66"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/face-sticker/README.md",
+   "bytes": 2499,
+   "sha256": "6b08d8be3fc103653eda4d4802e6ba5419b6d1633f8795d15f370b3a8053a9c5"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/fine-light/README.md",
+   "bytes": 2642,
+   "sha256": "367fb1339234d3a89f9987d6557a15c9042d21e6f2f9b863bb7ae04ec66bf13e"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/floating-caption/README.md",
+   "bytes": 1798,
+   "sha256": "57137d9547e9b824d46519e846aa39d3e79ab64164b3acbe0107082dd4b7d531"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/glitch-backdrops/README.md",
+   "bytes": 2089,
+   "sha256": "2ed1a4f370c6c3d6ee8efd3108614c1d7076aea3afca48d1d77b5e1f6bebf908"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/halftone-word/README.md",
+   "bytes": 3675,
+   "sha256": "49e2ae610af44f45afef4d07eee5238d419e83546b5b47474b65366d5b1838b7"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/ink-print-title/README.md",
+   "bytes": 3134,
+   "sha256": "2c22502a79766c9123b43a7e12e1e207877af3621b7e9a892a9409fe33ba10be"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/kinetic-text-stack/README.md",
+   "bytes": 1594,
+   "sha256": "5b915e86ecadca59aa12094b3fd39954482ce3b58d2a99f848d50f65889fbc3e"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/layer-stack/README.md",
+   "bytes": 3157,
+   "sha256": "e99b8784b62be71fddfc1bfb0cbbb8b1e947c95dfb5e37af7901709596f446a6"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/layer-stack/index.ts",
+   "bytes": 100,
+   "sha256": "0585ef87ad8314fc9db0009af4d48f9dd143e8b423b08f9d86f1b875f217fcfc"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/lens-paper-kit/README.md",
+   "bytes": 4991,
+   "sha256": "0eb70e9286db612de63407d2e44a993e48435499201c974386d976066aed9e29"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/lens-paper-kit/index.ts",
+   "bytes": 197,
+   "sha256": "cc5207ec667592393ac65d31f5ff4a5c1cc4a19645a4b0ddd0ef056d11aab18e"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/lens-paper-kit/motion.ts",
+   "bytes": 5087,
+   "sha256": "2daf10726d26c491d1d6b9997ce69893623381e88ef971cd2175b5c7242bfdab"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/logo-assemble-outro/README.md",
+   "bytes": 1688,
+   "sha256": "46062e7dad27e6f89490c3f4bc7cf71a69e0ddefb7149635466eac968a03c2dd"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/loop-ring-outro/README.md",
+   "bytes": 1586,
+   "sha256": "28846f82256cd55be813677d29ee01b23b81758793fcbdc6a0142acaf026dca9"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/magnifier-lens/README.md",
+   "bytes": 4175,
+   "sha256": "e11b2650fa94ae696eca7cdff4529ef2b1dc79629a5ed27dc08e3c768d58a8bb"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/negate-gray/README.md",
+   "bytes": 3886,
+   "sha256": "8ea0b98e76d5c89cab73201c272bbb7781e8e6e44a2670ee2a43ea7c112ad336"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/news-anchor-flash/README.md",
+   "bytes": 2105,
+   "sha256": "7ad869cfbe8c342fe34fcdf07eec99bfcde95d43477a4184c4c63ab20d31b3d8"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/news-card/README.md",
+   "bytes": 470,
+   "sha256": "cf1e3dfefb7c1547a5136d1cddd5729e6187eafd7dedcf5c8f291da0248b0923"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/paper-desk-kit/README.md",
+   "bytes": 11212,
+   "sha256": "9bcbf79b07b0dfeb819dd3957a301950eeaa29309d56a377b187025caa9be04a"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/paper-desk-kit/index.ts",
+   "bytes": 503,
+   "sha256": "c47612fbeeba28017bd9bca2f3890746b1dc842dee2523d023e4fa1f81ad5620"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/paper-desk-kit/texture.ts",
+   "bytes": 7037,
+   "sha256": "2ede5fa083b577900a082915e028d67e3973916250cb0266eccdac7ba7e985a4"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/paper-desk-kit/typography.ts",
+   "bytes": 8023,
+   "sha256": "0b53e73953fbd6c554ed1f41fabb7f7395add12f66fa668ec582b2f16fa03988"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/pip-demo/README.md",
+   "bytes": 1631,
+   "sha256": "91712530dcbaf5289ca4d1d6d1f443a13d6c976d39aeee5a846631e061fe0e45"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/pipeline-flow/README.md",
+   "bytes": 842,
+   "sha256": "2cbdcaf9229b8a1e2ee712fd9bb6fb71b88c09a541e956b111baa93e4b63a103"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/portrait-reveal/README.md",
+   "bytes": 458,
+   "sha256": "5b8bb91a4e07bce548305768e5c01a98b54331c8e2356f06a88b16748396637f"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/power-on-mark/README.md",
+   "bytes": 7514,
+   "sha256": "32cb9a196ad4c207e844d7da2636c3ecdaf37e724965c05f0966deff60e09eac"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/prop-actions/README.md",
+   "bytes": 3914,
+   "sha256": "aeef9fa3321ce75e87249dbd5f58fa5c0104a99cbe1113d1be97c503fa174e19"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/rank-list/README.md",
+   "bytes": 3580,
+   "sha256": "6f6ffcea33341ba423d61434e0ee9e0db3d0aaaab5c8dbf38bec56b0a7c81d04"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/redact/README.md",
+   "bytes": 2313,
+   "sha256": "499d3dcaaa136187da6159a2ee148105e48de8582990d2a13e26614dafa9bf25"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/ripple-grid-bg/README.md",
+   "bytes": 1978,
+   "sha256": "dccf5e8248418c510b47c1dcb1520750a8802132d03ced28ce8425dd6483d63e"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/screen-stage/README.md",
+   "bytes": 1463,
+   "sha256": "611483c101ddab698a9fe2ede5ab15f4d667059befc5b14ad8933aa866a70a5c"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/screenshot-flow/README.md",
+   "bytes": 618,
+   "sha256": "f784651082f58fe849d6b7596910aa1c3af84a35965d6a8c52ea4cb1d502c754"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/seg-timer/README.md",
+   "bytes": 1216,
+   "sha256": "c41317027b22b4c98d39ce8b379df8f7dd3c37391d55ea14fde582bea929ac14"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/sound-kit/README.md",
+   "bytes": 5749,
+   "sha256": "109ae0a83f4b90b7ecbf3e3b44226bfc2e148cc43e308ca14098dc7cc233557c"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/sound-kit/explainer.ts",
+   "bytes": 15098,
+   "sha256": "34c15f66e7ec820e1eda24cc2f12a94493a10de2625bde7c387e159b1696baf2"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/terminal-window/README.md",
+   "bytes": 1428,
+   "sha256": "3f54ab5bbf46eda7d88672ad8037365c43591478f8e4b76ccd6bbf06fa220ea0"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/text-fx/README.md",
+   "bytes": 2530,
+   "sha256": "d83fa59353cdafc6e19463d0d2993fa97ef9064ded0aac4f2aed9e776b3ab093"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/typewriter/README.md",
+   "bytes": 1515,
+   "sha256": "d525da5d84fb692f7fab1b2316d2295959e1c486b9be0590df667bba6d575d9e"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/ui-flythrough-3d/README.md",
+   "bytes": 2275,
+   "sha256": "a84b3df7df0cd5506270074decd522114f0e056af8f0655afdcdd6babc1747e7"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/virtual-camera/README.md",
+   "bytes": 1779,
+   "sha256": "71941056875e10cfda226ad17c3bcc04bd20fbb4c54a9789780c440fea97e536"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/library/wood-plank-impact/README.md",
+   "bytes": 3745,
+   "sha256": "beae693c88ccd51aef715a036b780e33c2331019339ffd348f8f113a8513eb12"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/shots.ts",
+   "bytes": 708,
+   "sha256": "29a342ace84a5c996a035bc414e5c16b651047f6b5a5408da6e7340da036fede"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/wordAt.ts",
+   "bytes": 767,
+   "sha256": "4ef94acb08fe3dcfa5559c9e84bace6cf5221015e770f275301f9fde704bb2a2"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/src/words.ts",
+   "bytes": 191,
+   "sha256": "800abedcf5d03eb84af0ed7a90902482bc1e5834a1516db844bcfaaea5881b6a"
+  },
+  {
+   "path": "skills/xiaopu-motion-generator/template/tsconfig.json",
+   "bytes": 426,
+   "sha256": "4171af31f48972d8088aaad75b47adb167572a669cd4db4665ffce8c96024a3b"
   }
  ]
 }
