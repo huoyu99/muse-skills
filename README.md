@@ -3,7 +3,7 @@
 yu 的自定义技能库。新增、更新、修改技能后同步到这里；
 复活包只引用本仓库，不再重复打包技能。
 
-技能数：21（生成时间见 MANIFEST.json）
+技能数：22（生成时间见 MANIFEST.json）
 
 | 技能 | 文件数 | 大小 | 说明 |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ yu 的自定义技能库。新增、更新、修改技能后同步到这里；
 | [verify_deployed_web_fix](skills/verify_deployed_web_fix/) | 2 | 7 KB |  |
 | [voice-clone-tts](skills/voice-clone-tts/) | 5 | 18 KB | Clone a voice from a short reference clip and speak any text with it, using VoxCPM2 through the free public OpenBMB demo |
 | [web-game-foundations](skills/web-game-foundations/) | 1 | 5 KB | Set browser-game architecture before implementation. Use when the user needs engine choice, simulation and render bounda |
+| [x_post_fetch](skills/x_post_fetch/) | 2 | 4 KB |  |
 | [xiaopu-motion-generator](skills/xiaopu-motion-generator/) | 152 | 1069 KB | 手里没有任何素材,从一个主题开始,用「AI 写代码 + Remotion」做一条知识讲解视频(口播 + 动画 + 配乐音效 + 字幕),十一个环节:主题 → 脚本 → 口播稿(含人声)→ 风格帧 → 分镜 → 小样 → 分镜片段 → 样片  |
 
 ## 使用

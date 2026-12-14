@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14 11:45 UTC",
- "file_count": 528,
- "total_bytes": 7419909,
+ "generated_at": "2026-12-14 14:02 UTC",
+ "file_count": 530,
+ "total_bytes": 7423768,
  "files": [
   {
    "path": "README.md",
-   "bytes": 4737,
-   "sha256": "e49c4c0fc8638f0fbb89bb42273e72966a3226f092f7b2490644602313ac3146"
+   "bytes": 4792,
+   "sha256": "908055c3252f61ae46b7349ae3a960d46120b75075a277619525446f6be4c62e"
   },
   {
    "path": "skills/clean_up_new_api_account/SKILL.md",
@@ -1882,6 +1882,16 @@
    "path": "skills/web-game-foundations/SKILL.md",
    "bytes": 5004,
    "sha256": "c447a063e1e96b30f640e557b0295bf985988fdf5b901647ff65779195089768"
+  },
+  {
+   "path": "skills/x_post_fetch/SKILL.md",
+   "bytes": 3525,
+   "sha256": "3f49db17eac50a778db5b3120b0642948409db5e4b026e4a3555a914aeb6fa16"
+  },
+  {
+   "path": "skills/x_post_fetch/skill.yaml",
+   "bytes": 279,
+   "sha256": "86784fe40888512dd0a873c9059ed201e0ec72379797b0c249cfca8fefea5b51"
   },
   {
    "path": "skills/xiaopu-motion-generator/.claude-plugin/marketplace.json",
