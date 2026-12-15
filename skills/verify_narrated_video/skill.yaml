@@ -1,0 +1,21 @@
+name: verify_narrated_video
+title: Verify a narrated video
+description: Probe a rendered narrated video for a present and audible voice track, a spoken first line, and scene and subtitle alignment with the narration before delivering it.
+category: "Media"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:94cca096-beeb-48e7-b303-7bd7b2dc8e3e
+  - message:assistant-msg-01a27479-031e-7856-a55b-f987395dce7f
+  - message:995958cf-312e-4860-bc40-9be610c98e40
+  - message:assistant-msg-01a2744b-ade1-7fd4-ad71-d6035dfee293
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, every delivered narrated video names the audio track, first line and scene alignment checks run on the rendered file, and no delivered video is reported silent, missing its first line, or mismatched between voice and scene.
+    window_days: 30
+  needs_review: false
+  rationale: "On 2026-12-14 two rendered videos reached the user unverified. A test render had no audio track at all because the template demo carried no voice, and Muse admitted it had not checked the track before sending. Hours later a narrated promo video arrived with voice and scene mismatched, stuttering delivery and a silent first line, and the user rejected it outright. The shipped spoken_audio skill checks a voice file holds the intended words, but nothing covers probing the rendered video file, its first seconds, or narration against scenes, so this skill adds that method."
+  review_after: "2027-01-14T03:17:00+08:00"
+  reviewed_at: "2026-12-15T03:17:00+08:00"

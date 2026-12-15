@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14 15:17 UTC",
- "file_count": 537,
- "total_bytes": 7457993,
+ "generated_at": "2026-12-15 09:46 UTC",
+ "file_count": 721,
+ "total_bytes": 10018351,
  "files": [
   {
    "path": "README.md",
-   "bytes": 5166,
-   "sha256": "1d61e624e954270998281cb63d46116a971a0814a9ff813b9ad4fa66c290b226"
+   "bytes": 5375,
+   "sha256": "40b7b5617abe5b4221eba24c77783c1907dcb04e3354cc0dae7dfeadd50d14e7"
   },
   {
    "path": "skills/clean_up_new_api_account/SKILL.md",
@@ -20,8 +20,8 @@
   },
   {
    "path": "skills/defect-discovery/PROCEDURE.md",
-   "bytes": 68616,
-   "sha256": "2f72383cfa8573bad75694b45e04df0670f378b6b07ff04ad95c412ac1c0788f"
+   "bytes": 19992,
+   "sha256": "47bfbd436c8c2a63d54166da99aae9b7f30ac6ebfd1f62bddeca24a340ed99e9"
   },
   {
    "path": "skills/defect-discovery/SKILL.md",
@@ -29,14 +29,49 @@
    "sha256": "0b607b9266f60d654e9c95dce6c6a38de5665a18610fbc4b69aa32542b3f664a"
   },
   {
+   "path": "skills/defect-discovery/enumeration-tracks-dynamic.md",
+   "bytes": 9157,
+   "sha256": "49fcdd798897cbd229cd0ea5b351f25478014b0b8ea9f6490731afc7626c94d8"
+  },
+  {
+   "path": "skills/defect-discovery/gating-diagnosticity-premises.md",
+   "bytes": 6395,
+   "sha256": "0bb3811c0591a40bd9470b22828e1003a4f72b3b7cc374d9dd86f0ef6d5ce873"
+  },
+  {
+   "path": "skills/defect-discovery/phases-handoff-modes-reporting.md",
+   "bytes": 2344,
+   "sha256": "355b761d5722d59bce48df743a677d08ad11d5fb33eb9e2178cccacd75618767"
+  },
+  {
+   "path": "skills/defect-discovery/reading-discipline.md",
+   "bytes": 22511,
+   "sha256": "63ae8ad8b7c890a3cf08ccc6236646934ca032d04e6dd19328d3e0befde05de1"
+  },
+  {
    "path": "skills/defect-fixing-verification-loop/PROCEDURE.md",
-   "bytes": 43688,
-   "sha256": "ab47e3d29de6f2daf039b456dd633ff50a91c0366ed09de2e7cbafa72f40a935"
+   "bytes": 19829,
+   "sha256": "3c67cd663e0356ba7d4d578b8290bc51d0ae6d26f5fecb5f92687d6837e297ca"
   },
   {
    "path": "skills/defect-fixing-verification-loop/SKILL.md",
    "bytes": 1203,
    "sha256": "ea14fd812a11628459bf593cac68a07e13056da6c55a9043495a8ba66e611bfc"
+  },
+  {
+   "path": "skills/defect-fixing-verification-loop/final-check-detail.md",
+   "bytes": 14598,
+   "sha256": "29bde7b1a9ca993112fbeafb73bbf6c7b45d689b136b2dd8a54d0c5ef1f8c3b2"
+  },
+  {
+   "path": "skills/defect-fixing-verification-loop/preparation-detail.md",
+   "bytes": 6546,
+   "sha256": "d25f3226da263016704e63478c11898f011c9bb70501515a3423b5d4ecbd7ec7"
+  },
+  {
+   "path": "skills/defect-fixing-verification-loop/production-discipline-detail.md",
+   "bytes": 11752,
+   "sha256": "708cd55d834d06590a7f12bb1274c0ff3685edec95d94364f5746aed80df6cd9"
   },
   {
    "path": "skills/douyin-open-cli/SKILL.md",
@@ -97,6 +132,871 @@
    "path": "skills/game-ui-frontend/references/frontend-prompts.md",
    "bytes": 3712,
    "sha256": "3485139464cb56670bbdaef5f65bb0c657fc27b4c7106723005f5fe79aed0368"
+  },
+  {
+   "path": "skills/huashu-nuwa/SKILL.md",
+   "bytes": 20097,
+   "sha256": "cbf8c7821fb45b2ca752ce317664f9f69b097a59fafdd22f2a9f10b8eb5a47da"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/andrej-karpathy-perspective/FIDELITY.md",
+   "bytes": 2781,
+   "sha256": "ecc55d0ce3aa86ca2c0e517f11bae747f639e376994464e15ae16072e8bc9390"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/andrej-karpathy-perspective/SKILL.md",
+   "bytes": 31648,
+   "sha256": "0166d6f052cccfa034ab98bbe472276859feb7812bb6dcfd9c60c2bc5b63221b"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/andrej-karpathy-perspective/references/research/01-writings.md",
+   "bytes": 25489,
+   "sha256": "5644e2584af2422b5013c7509737fc25aca46370865b0175e484737ba3db9cf0"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/andrej-karpathy-perspective/references/research/02-conversations.md",
+   "bytes": 12511,
+   "sha256": "70dc0cc5d855ae3464b75a04be15d236ece1201e0ec5dbc4fac5ee78e690c741"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/andrej-karpathy-perspective/references/research/03-expression-dna.md",
+   "bytes": 12644,
+   "sha256": "cae66826b223f52267e808f65cc399d504e5032250ca975d0ccde08d9eb137c8"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/andrej-karpathy-perspective/references/research/04-external-views.md",
+   "bytes": 11520,
+   "sha256": "4166f1812bf23aaf35d4049fb72dd07fc6436b9cde5ebb1b909ed5f8e881d97c"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/andrej-karpathy-perspective/references/research/05-decisions.md",
+   "bytes": 9331,
+   "sha256": "9f6df84a7200483da6ee70cd2a927ee5dfe57eb521ba87eaf9d9c3298520b31c"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/andrej-karpathy-perspective/references/research/06-timeline.md",
+   "bytes": 5231,
+   "sha256": "82d8b441c02105bf31d8769c3a2b85aefcf81f5d90f020b8ae3d29fb70307133"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/elon-musk-perspective/FIDELITY.md",
+   "bytes": 4365,
+   "sha256": "03a7d869fc115fc2553bb13adcf517bb9793b5c314428890f8e494438f4e73fe"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/elon-musk-perspective/SKILL.md",
+   "bytes": 28250,
+   "sha256": "da803b1bd471841888e4681f3d58f1b50ca2ae2a4307ce1da395288b64ec9742"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/elon-musk-perspective/references/Elon-Musk-思想体系调研-20260404.md",
+   "bytes": 17831,
+   "sha256": "bd773e6634edb112976a2033786d5eeefd349793564b29996f4ca7e0a2161e70"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/elon-musk-perspective/references/research.md",
+   "bytes": 3449,
+   "sha256": "cdca7d796152074c52fcfc9b87d48e3d203ae6fab1eb6beb30a55af79fb66698"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/elon-musk-perspective/references/马斯克决策模式与行为分析-20260404.md",
+   "bytes": 16229,
+   "sha256": "61c24a6734e4f1857cf9f391d39c7dbb50df340cfb2057290df2d405227237c4"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/elon-musk-perspective/references/马斯克即兴思考方式调研.md",
+   "bytes": 11913,
+   "sha256": "d22fd8d86de38f35fc2672abff052f1fa54357f7fc2602b6c2363e11d8a76b03"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/feynman-perspective/FIDELITY.md",
+   "bytes": 2729,
+   "sha256": "bf4e0a9ece15dbea428d319b1415e0b76d1d0e6ff54e36bbb7a0adbddc8b14ff"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/feynman-perspective/SKILL.md",
+   "bytes": 28201,
+   "sha256": "3aa96eb60bfa2da5f7376a7d02bb0bc2a71ee07b6b613c585da763e95bb6a519"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/feynman-perspective/references/research.md",
+   "bytes": 3785,
+   "sha256": "1a85b01a3317db7e887b4c2105f368e628c791cf8f11cf173d8b37f64dc605d7"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/feynman-perspective/references/费曼外部评价调研.md",
+   "bytes": 16683,
+   "sha256": "894818139a1e7d5e64dc36316a1b3b8fcb73917c28123b87055aed3567eff3a3"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/feynman-perspective/references/费曼著作与系统思考调研-20260404.md",
+   "bytes": 16807,
+   "sha256": "fa1a36fd132467f14da2ea0886d13c47b06be962d5fa74733841ec80b1e842c4"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/feynman-perspective/references/费曼表达风格调研.md",
+   "bytes": 14116,
+   "sha256": "5beb788e9b5f92e7cce4e28712502702b9ceff02bbad1ef5b991c0a619d1b8af"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/feynman-perspective/references/费曼重大决策调研-20260404.md",
+   "bytes": 18000,
+   "sha256": "5d53326e6a3f75c09141f10a929b2f9a17067d73bd7dbe76b550c6fdb7279503"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/feynman-perspective/references/费曼长对话与即兴思考方式调研-20260404.md",
+   "bytes": 17651,
+   "sha256": "e53447988a2464aa4117e4b7eeeace9a1677ea0aa5f5856c898eaf1315bd9c8f"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/ilya-sutskever-perspective/FIDELITY.md",
+   "bytes": 4568,
+   "sha256": "6db74c11e2250a05a1d706e43329a8f5f1bdc7525a860708d2f5ebb3fb26999b"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/ilya-sutskever-perspective/SKILL.md",
+   "bytes": 26960,
+   "sha256": "786f64401fd8a093efa5b2b37873105e7a3f36ecbfce81f8e8c1993c07695da3"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/ilya-sutskever-perspective/references/research/01-writings.md",
+   "bytes": 22682,
+   "sha256": "94302765d11c1d2a23c91da6e9198f6cfbea7acf3bb3f40ee55b33e1e2f2c7a9"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/ilya-sutskever-perspective/references/research/02-conversations.md",
+   "bytes": 25287,
+   "sha256": "e947a47a0cc8da96b9a795d977724e0f888d4fb3d24e244a77d46e4050931b11"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/ilya-sutskever-perspective/references/research/03-expression-dna.md",
+   "bytes": 15804,
+   "sha256": "0d6cc0f6bb6d76349e5c6c4f11161654743e9c1cc89faa95f15d5103add363e1"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/ilya-sutskever-perspective/references/research/04-external-views.md",
+   "bytes": 17892,
+   "sha256": "3258fe7f32012468f495462be09ff54867b54520472ff882899da6d3b89ed9c7"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/ilya-sutskever-perspective/references/research/05-decisions.md",
+   "bytes": 16583,
+   "sha256": "d5aceaaf79cc93a5a2336ae694a33f668d0fc79ccbc17543479d7c276f3564a6"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/ilya-sutskever-perspective/references/research/06-timeline.md",
+   "bytes": 12396,
+   "sha256": "732270390aa707cf7120a5f5707bace3068f4d0c8ac70ccf6b29a39f713956cf"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/mrbeast-perspective/FIDELITY.md",
+   "bytes": 1894,
+   "sha256": "757ea470009c732969ca9092ee756783cb57f418fc9371a46047f898f691251f"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/mrbeast-perspective/SKILL.md",
+   "bytes": 25746,
+   "sha256": "37d7da16655e5f7486e11267673e7a19b255086327bb282224173dec60f21980"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/mrbeast-perspective/references/research/02-conversations.md",
+   "bytes": 18319,
+   "sha256": "15695dba29f44e81264b8e7043d818bb2a7a81ae5819e6e4876742e7016b84f3"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/mrbeast-perspective/references/research/03-expression-dna.md",
+   "bytes": 20259,
+   "sha256": "caac9bbaab5102dca67988615afb87ed184795ee30ff52673aca59ad57bfdd78"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/mrbeast-perspective/references/research/04-external-views.md",
+   "bytes": 16483,
+   "sha256": "4a4a97491d2a88449a7c6f07ed874e780e2a5ec90e46dfc056767d92025cfc5f"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/mrbeast-perspective/references/research/05-decisions.md",
+   "bytes": 19918,
+   "sha256": "0c576eb438d24319c565f80a84d95348111847bef7ab4c75bb5da63804594a50"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/mrbeast-perspective/references/research/06-timeline.md",
+   "bytes": 13443,
+   "sha256": "7054d7f6059991c5320333e6e88724b4a73a273b1b183c2d79e0b5231ba72cbd"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/mrbeast-perspective/scripts/analyze_titles.py",
+   "bytes": 11004,
+   "sha256": "3c4864a56714fb265a39d463e5a132d9ec04320eeb56a6c6abbb2a57830f864e"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/mrbeast-perspective/scripts/fetch_youtube_subtitles.sh",
+   "bytes": 3150,
+   "sha256": "f9d9cc7a9e621a733dfa95c6f1f585ec0381163c7fa6df2bb247f30153a850ee"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/mrbeast-perspective/scripts/retention_curve_checker.py",
+   "bytes": 15396,
+   "sha256": "bb88d9eb098db9c0f5cebe0c6dd906a623dec830b86a3991a0b77407fa9ff022"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/mrbeast-perspective/scripts/thumbnail_audit.py",
+   "bytes": 14560,
+   "sha256": "c626f9d38dd7f01b0104ce96724a4df2e30f9c07d761315a30c0b6223d9a6590"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/FIDELITY.md",
+   "bytes": 5516,
+   "sha256": "0b803e2528836c98100b28586ebd91ca2d26ea991056cd8ddfbe9a9f6a202717"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/SKILL.md",
+   "bytes": 28993,
+   "sha256": "24b2ddc3a2d58f5f89938a823823462e45e22e93a2bdc02f91fe40aa98932cab"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/25-biases.md",
+   "bytes": 2080,
+   "sha256": "abfbac07b980a97c55ceebe63cdd1621de3503d304e304bdb5d0bbce8fe502c0"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/casebook.md",
+   "bytes": 25075,
+   "sha256": "60b7ef09edef4ab45e6f2f7ac3e27ae86279aca2d960227a5d10fec99be7706b"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/00-prior.md",
+   "bytes": 3036,
+   "sha256": "5a481709f0bd19b37000cd8c4f8afbf8d8b7a7432a947425f1ec33d093fa345f"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/01-writings.md",
+   "bytes": 5377,
+   "sha256": "2cf286c3649da3fbf2ef52055cf28834d2eabeae274ddc57ae53faad37d3c5ab"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/02-conversations.md",
+   "bytes": 4481,
+   "sha256": "cfcee287ca76eae1c2972ce286376c143bdcbe73636b776c6d2db1dc04cc8cee"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/03-expression-dna.md",
+   "bytes": 2601,
+   "sha256": "bda55c3229c2848f857cac4305a2260f47ea763edf49cc1be9e62ebc498325b1"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/04-external-views.md",
+   "bytes": 3891,
+   "sha256": "88e3beae3be32fa3eebe1bcef79e33da775ab17c77731011d2e20e140dbf0e62"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/05-decisions.md",
+   "bytes": 22449,
+   "sha256": "773b7117493d5b999c8f181d5ccb020c8a474a27afe1d5e2a2c992b9ce257c55"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/06-timeline.md",
+   "bytes": 3799,
+   "sha256": "9b5623e2943f08f93ca414b49fe6c918b1c66c3c1cb7d7a8524819993b55a8e5"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/holdout.md",
+   "bytes": 5333,
+   "sha256": "175892f29755c2f826d25e3fbbb7f52971298f4de2162962eb488ccda287d0d8"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/legacy-202604/research-index.md",
+   "bytes": 3524,
+   "sha256": "57e2e12d8a805315d99fb91102a58949a374eb28f74b1e9465db7daad41dc2b9"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/legacy-202604/查理芒格思想体系深度调研-20260404.md",
+   "bytes": 17651,
+   "sha256": "42fce47390835ce90e9ee34d50e573fceb027efda6afe5b6af41f956410ebb2d"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/legacy-202604/芒格表达风格DNA分析.md",
+   "bytes": 14864,
+   "sha256": "fd95e17725c9c9b93a52425f6b28e0542bf5dc41b9637cb76179a904b97fad0c"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/legacy-202604/调研-芒格即兴思考方式.md",
+   "bytes": 16211,
+   "sha256": "1adcf224084965746c3f2b979e766beee1533f7596728e3285c6c2ee496f6be2"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/legacy-202604/调研-芒格外部批评与盲点分析.md",
+   "bytes": 15645,
+   "sha256": "56068aeb8850ce6063101a3ba02dd6b0b756fe15f88eca78566eda35fda32563"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/validation-20261109/grade-boundary.md",
+   "bytes": 2785,
+   "sha256": "bd37a171d9783efb289a47245ac4c61366434a710c026e2b78106ac699326242"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/validation-20261109/grade-holdout.md",
+   "bytes": 2499,
+   "sha256": "3e99c51f6a2f66fd7586d8c68d30c9f09bc5142c3c00af5ca475085f057c4ddb"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/validation-20261109/grade-task.md",
+   "bytes": 7889,
+   "sha256": "df854be3cde5f522ea3a7a10ae88c34498c8e7d947c2c2e3c2dc9162bdf707b7"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/validation-20261109/questions.txt",
+   "bytes": 1520,
+   "sha256": "f90bdb0a39d5dbce3c7450ead20e3e6f7615ecd262bcf23e0069f09638dd43ee"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/validation-20261109/raw-bare.md",
+   "bytes": 16093,
+   "sha256": "b52c8934891164c187bedd0c0512cae686ec9d6dd77d5727c00c70795ef2f01e"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/validation-20261109/raw-new.md",
+   "bytes": 10904,
+   "sha256": "3f6ad0408e4cee868ed380d71b87b057b65da4df0fad582a3fa85b758eac6b7a"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/research/validation-20261109/raw-v1.md",
+   "bytes": 7439,
+   "sha256": "ce16102d601116473ca85173b1203a7cb47447d44d890eaf2cf3b7413296d926"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/munger-perspective/references/voice.md",
+   "bytes": 11469,
+   "sha256": "5e507f56848e15df6fc8fcdd9596c9ba69501c5a53fe3285ffe2e0528f3b46e6"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/naval-perspective/FIDELITY.md",
+   "bytes": 4062,
+   "sha256": "06f761d34a81cb432510779bd3ce4e8498a34e3be1a53e5ff7ee649343390b92"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/naval-perspective/SKILL.md",
+   "bytes": 30553,
+   "sha256": "db38dc00db7859b8699988f0dde38bf02a8efc9a7a72c7d4211704be33147e94"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/naval-perspective/references/naval-agent2-conversations.md",
+   "bytes": 15682,
+   "sha256": "01b9dc22734960b103e4565444bd4a477aec8b51cebd89fae726c1e6309edffb"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/naval-perspective/references/naval-agent3-expression-dna.md",
+   "bytes": 17025,
+   "sha256": "a05315a211b9291003978f07662bebc5417d17d19332ff261b051ba36b64a940"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/naval-perspective/references/naval-ravikant-agent1-著作与系统思考.md",
+   "bytes": 21635,
+   "sha256": "a6546d9504aed351caf06ab5ff7e7dca1d54c84b2e43efdd926886871ef33f92"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/naval-perspective/references/quality-validation.md",
+   "bytes": 5806,
+   "sha256": "f0309693edae386cd555fbbec999473627bd3400c3880b067929cb5af32c8719"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/paul-graham-perspective/FIDELITY.md",
+   "bytes": 4303,
+   "sha256": "4b4606e7433b42317b216858798cace682f3dfcb52917deae288f41ff2b49f0b"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/paul-graham-perspective/SKILL.md",
+   "bytes": 31285,
+   "sha256": "f2e0149ef7a3c318153baa474f395dcfb4659be1ed27cbacf6e7796003bbc1db"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/paul-graham-perspective/references/research/01-writings.md",
+   "bytes": 32070,
+   "sha256": "657eeebe68e5319e9340d0b0aae432467914c989de60ca18f0ef3c10f5d28dc2"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/paul-graham-perspective/references/research/02-conversations.md",
+   "bytes": 30440,
+   "sha256": "e9c8835a1cd075644bf9e2e5c035b3ddb5d0ed1e3ba3abb8fdf74d6e582c82ed"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/paul-graham-perspective/references/research/03-expression-dna.md",
+   "bytes": 19289,
+   "sha256": "023f13a2a5c673d749ed16284ee3af2a5b060de4694dcaada4c7377b09609b2c"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/paul-graham-perspective/references/research/04-external-views.md",
+   "bytes": 20203,
+   "sha256": "bb0b0ee0d9ba538094b4fff0e635c0c6860bb015ae5e4b2f19e2a36afc54240d"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/paul-graham-perspective/references/research/05-decisions.md",
+   "bytes": 26760,
+   "sha256": "25bf86cae4660ad7280198c3b203fc5805c8fff5d43bda23865f656f460648ee"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/paul-graham-perspective/references/research/06-timeline.md",
+   "bytes": 11021,
+   "sha256": "1a5c1f34e47e96963f6da9117b5eaf484e6b4511b21f1336e39d5e6123179662"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/FIDELITY.md",
+   "bytes": 6140,
+   "sha256": "45596595e03df56bb146ac03665094932415b484127a5d4e0733bdc3be17171a"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/SKILL.md",
+   "bytes": 30554,
+   "sha256": "88a45d1cac7bf403a4d69e9884a031cec1fcbf5c24768d8c2b7510de25361fa7"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/casebook.md",
+   "bytes": 26627,
+   "sha256": "845cc38fdf6f1001ec98bc11a0cedc0ecec2d61fe0024e1a1921e064b78a70fd"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/demo-conversation-2026-04-05.md",
+   "bytes": 8753,
+   "sha256": "7fc02dc4b668861dc4412e9a5c88da847acdcf55f773ee11283a971254419fad"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/00-prior.md",
+   "bytes": 2612,
+   "sha256": "566cf8e9a034f51bbafddd06f503a11386e3f64a7a0c68c982c5e37d0178545f"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/01-writings.md",
+   "bytes": 21523,
+   "sha256": "d0c92d4fb52e1cfca373e6cf1baac1bb90de93607a02b83eb46c8bb59e7683e4"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/02-conversations.md",
+   "bytes": 29942,
+   "sha256": "1d911bfdd956bef544c8bba7402082a2c40284be83a834557a47710e79fc3870"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/03-expression-dna.md",
+   "bytes": 29068,
+   "sha256": "b0566a6a3eada6e54316ca1d3eaedf5368758d70e009e6d9e3ca8c85358cc767"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/04-external-views.md",
+   "bytes": 29743,
+   "sha256": "6eedebf0fc9de5a35a51ac6e37d1af35c0635424fc91c0e7847e5c7c495272f5"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/05-decisions.md",
+   "bytes": 24463,
+   "sha256": "2de85d862bb2b82f5ed1df88be010a14c286f0a6306287ed0afcca28d9fa19c9"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/06-timeline.md",
+   "bytes": 20440,
+   "sha256": "c950a73b68c77c8741b81768636463fd4e8ea249ea1c08485f7c9e6b9d9f13c3"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/07-upgrade-2026-11.md",
+   "bytes": 16642,
+   "sha256": "bfd7d3cdef364550c66aca69d9ad17bbf81dc6ed69b1f66c17c26c1f35b30e48"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/holdout.md",
+   "bytes": 4701,
+   "sha256": "510248cf812a586efb04358ae544656f61e034bec90c364ed5d742a1a15583b3"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/validation-2026-11-09/答卷-v1.md",
+   "bytes": 9503,
+   "sha256": "7044ef0575c999c0af8ec5485cdff8dd69e852068a280329bf757f8ab5314e08"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/validation-2026-11-09/答卷-v2-第一轮.md",
+   "bytes": 11251,
+   "sha256": "26ca6c09a1c73e0a77d6819d887a06250b70527ef15d4428da224f18114b7755"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/validation-2026-11-09/答卷-v2-第二轮.md",
+   "bytes": 12504,
+   "sha256": "1b882affcd938e7bedf00ddabd6743b0c271db196253bf0e12b00c92e3d2f3e2"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/validation-2026-11-09/答卷-v2-边界.md",
+   "bytes": 2284,
+   "sha256": "77853e4478bcae94de95176e4968e323e979e90c0ecd7d126591504059392fbd"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/validation-2026-11-09/答卷-裸答.md",
+   "bytes": 11142,
+   "sha256": "8d467fdd8bd00eeda7dbaa2827c8d6707a6d1b101e6b7d73dd11b0a914bb17dd"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/validation-2026-11-09/评审-任务-第一轮.md",
+   "bytes": 7851,
+   "sha256": "8222b13ac8e047e339bd8cc31b62a4c1069e659fee1a9ab63d9d59a26b8bc977"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/validation-2026-11-09/评审-任务-第二轮.md",
+   "bytes": 7465,
+   "sha256": "ac48c8b40bd685320e8b6e72d6962fb4c6e5ffc5d338503f9fc3d6eb3d2b099d"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/validation-2026-11-09/评审-封存-第一轮.md",
+   "bytes": 5361,
+   "sha256": "d284565c9a00c67bb226c318949d8f8c2bab949144988a0fa098bbeac9eca1f3"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/validation-2026-11-09/评审-封存-第二轮.md",
+   "bytes": 4468,
+   "sha256": "f1fc8a8780c62564ec966b72bde48596c258130f7815afeb957919985ea36d13"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/validation-2026-11-09/评审-边界.md",
+   "bytes": 2615,
+   "sha256": "fdf1b506b45e0d8aa3b928ddeea98a80a48bd3956ab9cbd1ae888582341feb36"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/validation-2026-11-09/题目-任务与封存.md",
+   "bytes": 2803,
+   "sha256": "810c0022b0a825605d46dcb9e4b0eb3d6e9b3185fa547d6d8ea58a22ef9ce26e"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/research/validation-2026-11-09/题目-边界.md",
+   "bytes": 256,
+   "sha256": "f410c4ca8296a5c39ed5ed03a8a6c4254c8640ebc3f29f45c796312ca5d192b3"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/steve-jobs-perspective/references/voice.md",
+   "bytes": 10546,
+   "sha256": "c641063c20a48286092752553168a09d37c01c156f437ea23b220d544a404bb0"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/sun-yuchen-perspective/FIDELITY.md",
+   "bytes": 2747,
+   "sha256": "bc42a78854e5c6ebc04c2849c5cdf8a7a7bb04e4504ab0462a0f420da802d91b"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/sun-yuchen-perspective/README.md",
+   "bytes": 12348,
+   "sha256": "ec92e4096de8af756474d07a7616bebd936ce276a27ceb8dc76874a12d4728bc"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/sun-yuchen-perspective/SKILL.md",
+   "bytes": 31741,
+   "sha256": "77572b9ef87b0ec70073ada6964033022bf0ad542f40b99951ab3d4fe872ff21"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/sun-yuchen-perspective/references/research/01-writings.md",
+   "bytes": 30229,
+   "sha256": "11ab2846d680624c0a5788e01cbb6a8c145c1932c942299d606509ac6089d8c6"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/sun-yuchen-perspective/references/research/02-conversations.md",
+   "bytes": 23697,
+   "sha256": "45fc98e81723172317900abe7f14d06e0c6c8fbc352ce501bb4dcb81523e0e3e"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/sun-yuchen-perspective/references/research/03-expression-dna.md",
+   "bytes": 14280,
+   "sha256": "406a6334f29de962a18b739d6e33048ddfcb2f96492bcc4e75f037e717173fa4"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/sun-yuchen-perspective/references/research/04-external-views.md",
+   "bytes": 19600,
+   "sha256": "2e726a892c11a911dd0e10d4f683b72429ec6e63f6ac314808cb166e686a726c"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/sun-yuchen-perspective/references/research/05-decisions.md",
+   "bytes": 31811,
+   "sha256": "92ffca8dc5c11b0483a6f3416355bfa9ddfcf6ce6e1628cd9646219d79edb794"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/sun-yuchen-perspective/references/research/06-timeline.md",
+   "bytes": 10457,
+   "sha256": "ae89abbcb36a04dbbaf7c5526f50224a92e5094382d3b36e790a92a647354bbb"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/taleb-perspective/FIDELITY.md",
+   "bytes": 3658,
+   "sha256": "5d445dcc951f0f8c997a3b1aa7bdff7c2d90a3180603eefa05a7df15d15682ef"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/taleb-perspective/SKILL.md",
+   "bytes": 30118,
+   "sha256": "c412b217c76f2c66ebd2ef100ff8252059e9e26bcdddad968d031d9a4768028f"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/taleb-perspective/references/research.md",
+   "bytes": 2434,
+   "sha256": "10cde0f968b38e4e392a280ea150b88f678a0cc96b0d4fc312a6f78ec02b6b23"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/taleb-perspective/references/塔勒布外部批评调研.md",
+   "bytes": 14736,
+   "sha256": "fb659be477a2fd4399d76fee27933b46d2212b841e21040b1bf73e4b1c7b5532"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/taleb-perspective/references/塔勒布思想体系调研.md",
+   "bytes": 14958,
+   "sha256": "991171596640a8d8e30b5b94bc5210dbf81c85dc51a55207ed4e920ce003537b"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/taleb-perspective/references/塔勒布深度对话调研.md",
+   "bytes": 11316,
+   "sha256": "461e86f1e356237462fe998ac0dfd1f7fcdb88b792fa4da751cf86800604458f"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/taleb-perspective/references/塔勒布碎片表达与社交媒体人格调研.md",
+   "bytes": 14579,
+   "sha256": "ebd18e605ecc1d54953ac0c53deef8d45eb304899e6e587d195e7d838aed65ac"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/taleb-perspective/references/塔勒布重大决策与实际行动调研-20260404.md",
+   "bytes": 17112,
+   "sha256": "d8af4ff8ebcddc64f242b4a5d65f42a7e91455556cbc89950cbef3ac0d2c4bbd"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/trump-perspective/FIDELITY.md",
+   "bytes": 3937,
+   "sha256": "7e197c91274ae9da4c3fdfa78d771600d15e413c221fcaf32cad77db1a885b2f"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/trump-perspective/SKILL.md",
+   "bytes": 30256,
+   "sha256": "519c87f78200f0f6d7020fb90dfbce77c99ad502916d87805b455a8016254b97"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/trump-perspective/references/research/01-writings.md",
+   "bytes": 20298,
+   "sha256": "e57f2e29ba7440728408dfe6f11a4403acdd66527b12af156e013c37d831e432"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/trump-perspective/references/research/02-conversations.md",
+   "bytes": 18842,
+   "sha256": "08a7c18ef844657c12fbced40f19b6f176977079e8fc8a2765506fa8ce48c300"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/trump-perspective/references/research/03-expression-dna.md",
+   "bytes": 54113,
+   "sha256": "beecd2ffeae92344fc7707140de5c1ea16ca0482a5e7de2ae59c6d7fde401e45"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/trump-perspective/references/research/04-external-views.md",
+   "bytes": 21918,
+   "sha256": "9ce2649e9b9f06da856d80c8121ddc3ec91ccdd2a638f7921e98ef03fdb8f8f8"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/trump-perspective/references/research/05-decisions.md",
+   "bytes": 73850,
+   "sha256": "e92212742b7260530e3207354085469be3d0a19ef03aea2b815beb1292d6468b"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/trump-perspective/references/research/06-timeline.md",
+   "bytes": 70727,
+   "sha256": "9487a9ae848c7f4cc921cff664873034de8b84116ab6c938150b55d99f5f086b"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/x-mastery-mentor/FIDELITY.md",
+   "bytes": 4304,
+   "sha256": "ae2932b39025f4894cfd3bd877e110756026d31b8763062dc95a63ca2f68f24c"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/x-mastery-mentor/SKILL.md",
+   "bytes": 16643,
+   "sha256": "799aeddd50b1497b3c25d5e10375a7a162ae06438b74ed1a39e0b9d675fbe322"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/x-mastery-mentor/references/algorithm-niche.md",
+   "bytes": 4679,
+   "sha256": "f0742d5dade4a56c6355910e9167377f1dad0ac0ffc0fb83a2c2ac6288fdb9f8"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/x-mastery-mentor/references/growth-monetization.md",
+   "bytes": 3564,
+   "sha256": "f53bdbdb1a51f371d1c3dbb96a7d2113053d7f531d34a00dc2846cc666506160"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/x-mastery-mentor/references/mental-models-heuristics.md",
+   "bytes": 10435,
+   "sha256": "af785b8faae66a04aa9a0420ef17ce434618a6174cddf1090550f280f7a3feda"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/x-mastery-mentor/references/quality-analytics.md",
+   "bytes": 4693,
+   "sha256": "6dcdec9a25b5aa9d49e88eb04784a81a8524614262f5e19c3143e3411f363010"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/x-mastery-mentor/references/research/01-writing-methods.md",
+   "bytes": 27691,
+   "sha256": "ece7c026fec1658829c7680ef14e803909b5f323c51c1f48ff616ee0dec27c46"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/x-mastery-mentor/references/research/02-growth-engines.md",
+   "bytes": 21346,
+   "sha256": "803bbe45344497d37e36ed65252c164f025d28cdacfe49d9346f9478f294a106"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/x-mastery-mentor/references/research/03-content-brand.md",
+   "bytes": 21855,
+   "sha256": "b9ee383ef2b83641403378ba28c1a4b95e439d79456fa610375fd85b97bc84d0"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/x-mastery-mentor/references/research/04-platform-mechanics.md",
+   "bytes": 19790,
+   "sha256": "6cd4e8ff396b26c2acd82759625b86ee46c5c35a135d0b87c7993190da76c933"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/x-mastery-mentor/references/research/05-ai-tech-niche.md",
+   "bytes": 21610,
+   "sha256": "b3e787da449671de0fa73f0cce7ed183b4442688f3a582367ea258dd25914895"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/x-mastery-mentor/references/research/06-cases-antipatterns.md",
+   "bytes": 18965,
+   "sha256": "77c0e1479636361d0e38f76d46a428fdaa553c7e4a714b1831980f3a4fc1165f"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/x-mastery-mentor/references/writing-workshop.md",
+   "bytes": 4102,
+   "sha256": "f19b547ffedeaf89f35e08c690055e8339f66d6e13a0a394aff0634833a13ac6"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhang-yiming-perspective/FIDELITY.md",
+   "bytes": 4448,
+   "sha256": "cc5c70fc2388e0bdab8576ff136318fc79fef140a1e39587bcf5e7a3aec69b84"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhang-yiming-perspective/SKILL.md",
+   "bytes": 29494,
+   "sha256": "1678459e320850b4e2a6f2a29ebc3bc991ece0daf06c6d87d3a2eb03f58eded2"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhang-yiming-perspective/references/research/01-writings.md",
+   "bytes": 17954,
+   "sha256": "9ee74c5c98990a6aa76a7823819be974d880f2aea41bd35766edf4df687c1cd9"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhang-yiming-perspective/references/research/02-conversations.md",
+   "bytes": 19465,
+   "sha256": "06373eed99b24d02630a07c03f68292caeec3958e80f7c6780286de623bd52b0"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhang-yiming-perspective/references/research/03-expression-dna.md",
+   "bytes": 10283,
+   "sha256": "73159ab70e14d64fd4c46ce52660f504de0fa2ab403a28172dbc61f4cdf8de1c"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhang-yiming-perspective/references/research/04-external-views.md",
+   "bytes": 15077,
+   "sha256": "2c98c8d858b61c4f5b157df39bd695cd1650a4424e64448d5d1887377bf6bd7b"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhang-yiming-perspective/references/research/05-decisions.md",
+   "bytes": 14823,
+   "sha256": "03f0087d67d6769c39f5f758a42e057c61fcf9a5104713d1f216b38bd913033c"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhang-yiming-perspective/references/research/06-timeline.md",
+   "bytes": 9887,
+   "sha256": "37d34c7ec0a891ad88e6461818640e2d1556ee5ba1f3e655866fb85f1fc7c02a"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhangxuefeng-perspective/FIDELITY.md",
+   "bytes": 4058,
+   "sha256": "4f53a2de2fa45872244242da4b58e8e29f4d0e6350135e92020b3fa3af529e9d"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhangxuefeng-perspective/SKILL.md",
+   "bytes": 24527,
+   "sha256": "7dbd490302d78245e1995f62cdd43fa63b434c44c8868091a8e8bb5fc3694b61"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhangxuefeng-perspective/references/research/01-writings.md",
+   "bytes": 2672,
+   "sha256": "c3594780cd21cf4012039e2a56bab04dd03614e2ba9d59e6096e4f44f9477779"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhangxuefeng-perspective/references/research/02-conversations.md",
+   "bytes": 17050,
+   "sha256": "c7b67db8b3a779e18d77faea07fd2aeb11227729a5e5e654f821491cd48d89bc"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhangxuefeng-perspective/references/research/03-expression-dna.md",
+   "bytes": 14573,
+   "sha256": "04c5abd474652e6ce93bad2dc37e2ea97d088c543c94273658be82b9085489b5"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhangxuefeng-perspective/references/research/04-external-views.md",
+   "bytes": 3557,
+   "sha256": "ef15f7f81c24c33a086cf578eee88ea274a4f987be1019d4969a515cd899d84b"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhangxuefeng-perspective/references/research/05-decisions.md",
+   "bytes": 16182,
+   "sha256": "9b06c99684f5070a0952f2c82392a58e1cbcbbfae240f78023fe9d4984054726"
+  },
+  {
+   "path": "skills/huashu-nuwa/examples/zhangxuefeng-perspective/references/research/06-timeline.md",
+   "bytes": 3730,
+   "sha256": "5452a97240f8a2fd57e737ba9237a6580c480f652b653d6d6f021247b7967417"
+  },
+  {
+   "path": "skills/huashu-nuwa/references/about-author.md",
+   "bytes": 10605,
+   "sha256": "e13a14ee26c0946f837da353db8ddf2245733989683ad294928d52a49ffba27f"
+  },
+  {
+   "path": "skills/huashu-nuwa/references/diagnose-playbook.md",
+   "bytes": 4584,
+   "sha256": "4bf56987f78c5704871eb43fffc210b442e0ee77107025266364a812cad4b05c"
+  },
+  {
+   "path": "skills/huashu-nuwa/references/extraction-framework.md",
+   "bytes": 8442,
+   "sha256": "205d391f84481a27072c750e05df38e5021ff928e5c95200248ad4ae7ba2e604"
+  },
+  {
+   "path": "skills/huashu-nuwa/references/fidelity-scorecard.md",
+   "bytes": 5307,
+   "sha256": "507c8c5e9fc183f4717a369242a9f5fdcae0e7bc2dd10cb47bcb6c252288ffce"
+  },
+  {
+   "path": "skills/huashu-nuwa/references/research-playbook.md",
+   "bytes": 10131,
+   "sha256": "e1d39d250a7f6a2f623c3b9601c4debb85c88bfe446e43328368293fe12b1c47"
+  },
+  {
+   "path": "skills/huashu-nuwa/references/skill-template.md",
+   "bytes": 12343,
+   "sha256": "ee4d08e8eeba3ef4fb908bd059ca6237a7fa427d46c5c9779fb90b1516fe6d92"
+  },
+  {
+   "path": "skills/huashu-nuwa/references/special-cases.md",
+   "bytes": 3558,
+   "sha256": "08c9e3dc6fd756cf4ad5d835e510895613e19663b6ba71a9e50554846b4afde2"
+  },
+  {
+   "path": "skills/huashu-nuwa/references/validation-playbook.md",
+   "bytes": 8963,
+   "sha256": "2da6308b517b648e33713d64b1470f58b3693c1d6b1f5f33ba4fde9822869d7a"
+  },
+  {
+   "path": "skills/huashu-nuwa/scripts/download_subtitles.sh",
+   "bytes": 1977,
+   "sha256": "bf347291516d0b0b2506985306c7450cf8816c222546998b10801c3250cf5b17"
+  },
+  {
+   "path": "skills/huashu-nuwa/scripts/merge_research.py",
+   "bytes": 8585,
+   "sha256": "65f7d4c5ed47a5dd70a8ffa0205615b4203ef0c63162cb376c42c70355b5cbe7"
+  },
+  {
+   "path": "skills/huashu-nuwa/scripts/quality_check.py",
+   "bytes": 19351,
+   "sha256": "b270bbccfdd2c310ac5fcfd5cdf05ce62beb49f7285adafca85d714e91f457cd"
+  },
+  {
+   "path": "skills/huashu-nuwa/scripts/srt_to_transcript.py",
+   "bytes": 3340,
+   "sha256": "3850d0c134d6c0b59c0f57c6231dcc8f9ff0b11d3482c326456eb1e7a31fec57"
   },
   {
    "path": "skills/identify_unknown_recording/SKILL.md",
@@ -1879,6 +2779,16 @@
    "sha256": "ad6b5d6bababa3fbd7d244e37c7890a7d681bc32fbee56628dba029f1d1a4e16"
   },
   {
+   "path": "skills/verify_code_before_push/SKILL.md",
+   "bytes": 4154,
+   "sha256": "d442ee231f4f0a20dd2ff5da3d48ef14951a694d6d82c3d83d4cff11aff16c34"
+  },
+  {
+   "path": "skills/verify_code_before_push/skill.yaml",
+   "bytes": 1864,
+   "sha256": "940ed3ae3a13b1906054a321914500e60bac12bd0b74f4c34b44e10dc30aadd1"
+  },
+  {
    "path": "skills/verify_deployed_web_fix/SKILL.md",
    "bytes": 4613,
    "sha256": "14dc48175f563d99f0fca4fbd7292ab4a2eec55dcbced35cad4e69c5efa31faa"
@@ -1887,6 +2797,16 @@
    "path": "skills/verify_deployed_web_fix/skill.yaml",
    "bytes": 2616,
    "sha256": "7ddd3a315a9f42f1cbfd92c7736c135e34e4e8f8595b7d2293e671e710f09bf8"
+  },
+  {
+   "path": "skills/verify_narrated_video/SKILL.md",
+   "bytes": 3169,
+   "sha256": "a4fda8b5d667b7e90256f56610941e59ceb4d0f21c769f5d49295f4353e28394"
+  },
+  {
+   "path": "skills/verify_narrated_video/skill.yaml",
+   "bytes": 1617,
+   "sha256": "be5df25fdc8435c01545adfd68357830efa2ab393231675423ca862db0ee1c00"
   },
   {
    "path": "skills/voice-clone-tts/SKILL.md",
