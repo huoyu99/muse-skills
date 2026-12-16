@@ -1,6 +1,6 @@
 name: verify_code_before_push
 title: Verify code before pushing
-description: Check external API signatures from the pinned version source, trace protocol and enum knock-on points, and enumerate CI gates before pushing code that CI or the user's machine must compile.
+description: Check external API signatures from the pinned version source, trace protocol and enum knock-on points, diff against the latest verified baseline, and syntax check every file in a delivered package before pushing code that CI or the user's machine must compile.
 category: "Work and knowledge"
 include_in_prompt: true
 skill_improvement:
@@ -13,11 +13,15 @@ skill_improvement:
   - message:assistant-msg-01a274a6-ede9-7856-bfc7-89700f4d829e
   - message:21851bf1-7d1b-4ee3-b9f8-a64432730908
   - message:assistant-msg-01a274a8-18a5-7414-87f8-cba48a1af6c0
+  - message:assistant-msg-01a27915-afa6-7c46-9ec9-55e17621c894
+  - message:assistant-msg-01a27916-472c-766d-a052-8e351f0cb91e
+  - message:e6ca1afc-3da4-4220-88e8-620b8b4acfd7
+  - message:12c6c03e-71a4-4fa5-a518-7e87555962ff
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: In the window, every pushed code batch that depends on an external API or changes a protocol, enum or default names the signature and knock-on checks run before the push, and no batch needs a second CI round for the same class of error on the same line or call site.
+    success_criterion: In the window, every pushed code batch that depends on an external API or changes a protocol, enum or default names the signature and knock-on checks run before the push, and no batch needs a second CI round for the same class of error on the same line or call site. Every package handed to the user to compile is cumulative from the last verified baseline, diffed against the newest earlier versions with no stale revert, and syntax checked file by file in its delivered form, with review scope and uncovered areas stated.
     window_days: 30
   needs_review: false
-  rationale: "On 2026-12-14 a Windows input method batch went through repeated CI rounds. Muse admitted it wrote a wasapi call from an old example without checking the pinned version signature, then the same line failed again on a parameter type, and a full check the user demanded found a wrong reference Muse had just added while fixing it. A protocol change in the same batch also missed roundtrip entries, a constructor field and a documentation link target. The unmanaged verification-before-completion skill requires evidence before claims but never covers checking pinned API definitions or tracing knock-on points, so this skill adds that method."
-  review_after: "2027-01-14T03:17:00+08:00"
-  reviewed_at: "2026-12-15T03:17:00+08:00"
+  rationale: "On 2026-12-14 a Windows input method batch went through repeated CI rounds. Muse admitted it wrote a wasapi call from an old example without checking the pinned version signature, then the same line failed again on a parameter type, and a full check the user demanded found a wrong reference Muse had just added while fixing it. A protocol change in the same batch also missed roundtrip entries, a constructor field and a documentation link target. The unmanaged verification-before-completion skill requires evidence before claims but never covers checking pinned API definitions or tracing knock-on points, so this skill adds that method. On 2026-12-15 the same project shipped a batch built on a stale baseline that reverted an earlier fix, and hours after a five rule error prevention process was agreed, a delivered package contained a plain bracket syntax error. Muse admitted the three review rounds covered logic only, the brief never named syntax checking, and the package was forwarded without a personal syntax check, then overstated unified formatting that a recheck disproved. The skill now requires baseline diffing, one cumulative hash checked package, a personal syntax parse of every delivered file, syntax named in review briefs, and formatting claims kept to what was measured."
+  review_after: "2027-01-15T03:03:00+08:00"
+  reviewed_at: "2026-12-16T03:03:00+08:00"

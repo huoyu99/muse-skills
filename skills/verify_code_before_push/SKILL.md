@@ -30,15 +30,29 @@
 
 - Classify each new failure against the previous ones before fixing it, and say whether it is the same class or a new one. A repeat of the same class means the earlier check was incomplete, and the fix widens to every site that check should have covered.
 
+## Deliver a package the user must compile
+
+- Diff every staged file against the latest verified baseline and the newest version from earlier batches before packaging. Treat every deleted or reverted line as suspect until you can name it as an intended change in this batch, because a stale staging copy silently undoes fixes that already passed.
+
+- Build one cumulative package from the last verified baseline, taking the newest version of each file and hash checking the result. One overlay the user applies once replaces a stack of batch packages applied in order, which is where wrong versions creep in.
+
+- Syntax check the exact package you are about to send, personally, file by file, after extracting it. A parse check such as `rustfmt --edition 2024 --config skip_children=true --emit stdout` on each source file catches bracket and grammar errors a logic review never sees, and a package that fails it does not go out.
+
+- Keep syntax and formatting claims apart. Report parse results as measured, and claim unified formatting only when every file passes the check under the project configuration, since tool defaults and project config can disagree.
+
+- Write syntax checking into every review or detection brief by name, and state what a review did not cover when you report it. Forwarding a package another agent assembled does not transfer the check, and a review scoped to logic leaves the syntax gate owned by nobody.
+
+- Write the tests before the code for state machine, gating and timeout changes, and settle any test that disagrees with the intended behavior before delivery. These paths fail on the user's machine in ways static reading does not reach.
+
 ## Report the result
 
-- Name what was checked, against which pinned version, and which gates actually ran. Keep the claim exactly as wide as that evidence.
+- Name what was checked, against which pinned version, and which gates actually ran. For a delivered package, name the baseline it was diffed against and the syntax parse result for its files. Keep the claim exactly as wide as that evidence.
 
 - Say plainly what only CI or the user's machine can still prove, and what result you are waiting for. A pushed batch is not a passing batch.
 
 ## Available connectors
 
-- [GitHub repository creation and write approval](~/workspace/custom-connectors/custom.github_repo_creation/CONNECTOR.md) for handing off a new repository and for the approval limits on GitHub writes.
+- [GitHub repository creation, acting account and write approval](~/workspace/custom-connectors/custom.github_repo_creation/CONNECTOR.md) for handing off a new repository, verifying the acting login on a rejected write, and the approval limits on GitHub writes.
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
