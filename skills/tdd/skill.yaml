@@ -1,0 +1,5 @@
+name: tdd
+title: tdd
+description: 测试驱动开发红绿重构（mattpocock/skills 选装）
+category: "Work and knowledge"
+include_in_prompt: true

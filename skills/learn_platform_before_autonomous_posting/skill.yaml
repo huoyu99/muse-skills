@@ -1,0 +1,64 @@
+name: learn_platform_before_autonomous_posting
+title: Learn the platform before autonomous posting
+description: Run an account autonomously only after studying the platform and the account's own data, writing in a human structure, fact checking dated, versioned and permission claims against primary sources, publishing the exact complete copy with its public page rendering, per format image entry, image visual quality and dispersed body image placement verified on runs checked for approvals they cannot get unattended, reporting counts and metrics from the live list with their source page and window, and testing one variable at a time.
+category: "Communication"
+include_in_prompt: true
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:c4f3de8c-76b8-4cc7-8540-ab7cbc07d738
+  - message:assistant-msg-01a298bb-63f5-7279-a8a9-d86d73d83978
+  - message:assistant-msg-01a298bf-75b4-7590-8545-00c09fd64d21
+  - message:54c15b61-7808-47a2-ae74-5ce554e7ccc8
+  - message:assistant-msg-01a298cf-5b45-78bc-afd4-0a134bd1ff1b
+  - message:f80df6f8-04ae-4c88-8de3-99a67ab97dbd
+  - message:assistant-msg-a119eebd-4441-9469-45a5-9c5fbc7f722d
+  - message:02c90de0-5aa2-4e2c-9923-cee05daaf596
+  - message:assistant-msg-223cd5b6-ba14-62fd-8a8d-b5d5729cb11e
+  - message:assistant-msg-eb504b38-9cae-1491-f76c-80d0b440d2ab
+  - message:assistant-msg-dfc095e3-b7dd-5f43-8d67-320716b1da42
+  - message:cron-delivery:toutiao-daily-auto-ops:4342b0f8-6755-48bb-a28f-0b0c3dac7f5b:side_chat:0819298a-1eb4-4618-b950-f8b6f3a511c9
+  - message:assistant-msg-799c6f91-8f63-2451-0a88-1ea38ccc7f56
+  - message:72b8c5b5-0ad4-4d2e-9847-82cc3c3ab04a
+  - message:e173623d-0893-4a2e-8f74-f83d738a5542
+  - message:assistant-msg-01a2a16f-522c-754c-8906-f1c58cb1236f
+  - message:45230040-0a18-4179-a637-d461719f3175
+  - message:assistant-msg-fcc67541-0951-154c-24bf-9698351c855d
+  - message:assistant-msg-4328e615-9512-58f3-1791-b5b52b1a8c0d
+  - message:ec40f3b2-4451-4498-a7d7-123e095e1bf1
+  - message:assistant-msg-69edf5ce-506d-6c0d-c4d6-85e0ddf84158
+  - message:2286e491-47c7-4efd-af42-c2d3b93517b4
+  - message:assistant-msg-b9544b2e-0f6e-e23c-53f5-9c20bf67a8ef
+  - message:6060b73a-8c08-4c11-9aa4-9602fb91e9b3
+  - message:assistant-msg-01a2ad77-00fb-7633-84da-630f00959537
+  - message:assistant-msg-b267535d-4ab0-9ab8-5f04-e792f510b47b
+  - message:assistant-msg-1b1ae92c-8c40-1277-103a-f89bbb28aa35
+  - message:a1725030-cc1c-4691-9765-1295334a5e73
+  - message:assistant-msg-01a2b258-be75-79cc-8c1c-d007a143ff13
+  - message:assistant-msg-0183b439-4f53-85e9-d30c-9994ac20ed2c
+  - message:assistant-msg-01a2b25a-d083-7c1b-875a-e0538f8ae8fa
+  - message:34b9f964-573c-4a53-a20f-f83e683af65e
+  - message:assistant-msg-01a2b29d-4f85-7d78-bddd-3ad41720b776
+  - message:assistant-msg-6335cf57-bc89-159a-be52-edb65cfd7f0b
+  - message:9d36cb1b-ff20-40a4-b2bf-cf5c8fb4a32d
+  - message:assistant-msg-01a2b7b5-d008-7912-8faa-33e00e450445
+  - message:2a2289c4-76e0-461d-bca0-d48ef971e540
+  - message:assistant-msg-01a2b7b6-d55d-7cde-a8e2-050fdb782df9
+  - message:9805335b-d597-462a-ad83-f850ca52710b
+  - message:assistant-msg-01a2b7b7-087c-7e33-ad65-40a1e88e9146
+  - message:b8c36c18-68a2-4492-a210-fdbc703e6cff
+  - message:assistant-msg-2dcb370f-429f-ca34-500c-d06498f4dfdb
+  - message:a659a6f1-d235-4411-b173-99bd22e97b09
+  - message:8deda61e-b50f-4c69-9d2d-567fc0c3ae7e
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, every autonomous or scheduled posting run starts from a recorded learning pass or the saved learning record, names what earlier posts did wrong and the one variable being changed, carries the exact final copy into the publishing task, reads the editor back for body completeness, cover and declarations before submitting, does not end a scheduled run with a dispatched publish outcome unknown and unrecorded, carries that terminal state rule in each scheduled job body itself, checks unattended steps for per run approvals and never asserts a long term allow exists or does not exist without verifying the actual options, preserves the completed draft after repeated upload failure without switching the tested cover form or duplicating the draft, verifies draft, review or live state and reads the public page rendering of title, author header, cover, declarations and topic line before reporting a post clean, checks dated, versioned and permission claims against the newest official release entries and documentation with not found reported as search scope rather than nonexistence, verifies the image entry exists in that format editor before planning the image route, looks at each image at feed size for visual quality before publishing and goes imageless rather than using a crude self made text card, and asks the standing image choice once when the library route is absent there, answers post counts and format splits from the live works list with disputed splits named as disputed, labels metrics with source page and window and never compares across windows, and does not re-ask per-post approval the user ruled out or post from general knowledge after a quality correction, and body images are dispersed after their relevant sections rather than stacked consecutively or placed at the end, with placement checked in preview and on the public page.
+    window_days: 30
+  needs_review: false
+  rationale: "On 2026-12-21 the user ruled direct full-auto publishing with no per post confirmation, while the base social_publishing skill requires showing the exact post for approval and lets scheduled work publish only an approved post. The first article then sat in drafts without a cover, a cover in a format the editor rejects cost over ten minutes, and the user corrected that the writing sounded heavily AI generated and ordered learning viral structure before further posting. The follow-up learning pass found small account posts worked through checkable numbers, imperfect results and answerable closing questions, that a third party multi-title feature had been retired, and that three-image covers, collections and in-post images had been missed, with the first article at 3 impressions and 0 reads that evening. The user then required a learning pass before continuing, sources split into official rules and third party experience, the account's own data checked against it, a saved handbook, scheduled task rules updated, and one variable changed at a time. The base skill covers voice, facts, approval and publish verification for a single post but never covers standing autonomous authorization, a platform learning pass, or the one variable test loop, so this amendment adds only that correction. On 2026-12-22 the learning record was followed, login loss stopped the morning and noon runs cleanly, and one cover variable was named, but the evening slot still missed. Prepared micro post copy lived outside the platform, the draft box was empty, and replacement copy was improvised from the titles. The evening worker dispatched the publishing task and ended without its result, the long article draft under the right title held only 81 of 1096 characters with no cover, and after the body was completed to 1072 characters the cover upload failed twice and nothing published. The skill now requires exact copy to travel with the task, an editor readback against the final draft before submitting, a run kept open until a terminal verified state or an unknown outcome recorded with its next check, and a preserved draft retried without changing the tested cover form. On 2026-12-23 the morning run repeated the dispatch and end failure even though this skill already forbade it, because the job body the unattended worker executed never carried the rule, and the delivery session again had to check the content list before a single image repost succeeded. The same day a cover upload needed a per run approval, no long term allow existed for that permission, the user ruled platform media library first, and the evening three image cover then ran from the library with no upload. The skill now requires the terminal state rule inside each job body with conflicting wording put to the user, and an approval check for unattended steps with a no approval route preferred inside the user's preference. On 2026-12-24 a draft written by another agent was fact checked before its scheduled slot and the check itself introduced the error. It reported two version numbers unverified and slated them for deletion because public search results stopped at 2026-12-15, while the official releases list held a 2026-12-23 release the user then supplied, along with an earlier launch date for the feature and official documentation showing separate assistants share connections, memory, rules and file access. Muse admitted it had turned not found into a negative conclusion. The same day the user ruled the other agent leads topic and writing, with Muse fact checking and publishing. The skill now requires release and permission claims checked against primary sources from the newest entries, not found stated with its search scope, and facts fixed without changing the author's stance. On 2026-12-25 the morning slot reported the missing draft without substituting its own copy, the noon and evening posts published and were verified, and the evening version claim was checked against the official release before publishing. Two reporting gaps remained. The micro post editor turned out to have no media library entry, only upload or personal materials, so the noon and evening micro posts went out imageless and the standing image choice was left to the user with no rule against re-asking it every run. That evening a count question was answered as 17 posts split 6 long and 11 micro from local records, while later reconciliation of the same records gave 5 long and 12 micro, and two earlier metric pairs could not both be cumulative because period reads exceeded the cumulative figure. The skill now requires the image entry verified per format with the standing choice asked once, counts and splits read from the live works list with disputes named, and metrics labelled by source page and window. On 2026-12-26 the evening long article published with a replacement box after each topic on the public page. Pre-publish checks had read the draft text and never the public rendering, the user's screenshot was first answered as a display problem on their side, and the follow up check then misreported a recommendation slot name as the author before the user corrected that too. The same evening an image upload approval was described as allow once only with no standing allow, and the approval record then showed the user had chosen a long term allow. The skill now requires plain text topics, a public page rendering read including the author header, a screenshot defect checked publicly before it is dismissed, and approval options verified in both directions with the recorded choice reported as observed. On 2026-12-27 a micro post went out with a self made text card whose words were correct but whose look was crude, with large blank areas and small type. The user asked whether the image had been checked at all, the first answer blamed page rendering of the body text, and the user then said such an image is worse than none and the form was stopped. The skill now requires looking at each image at feed size for visual quality before publishing, going imageless when no suitable real image exists, and reading a screenshot complaint as possibly about the image look rather than only its text or rendering. On 2026-12-28 an evening long article published with its two body images consecutive at one spot in the middle. The user asked whether they could not be inserted in the text and whether stacking them looked good, then ordered the post deleted and republished, specifying two images and not consecutive. The skill now requires body images dispersed after their relevant sections, never stacked or at the end, with placement checked in preview and on the public page."
+  review_after: "2027-01-29T07:26:00+08:00"
+  reviewed_at: "2026-12-29T07:26:00+08:00"

@@ -1,11 +1,11 @@
 name: clean_up_new_api_account
-title: Clean up a new API account
-description: Finish registering a new API account by inventorying every key signup created, closing one-time secret dialogs, and revoking spare keys with approval before reporting setup done.
+title: Register and clean up a new API account
+description: Register a new API account by a route verified on the live signup pages, then finish by inventorying every key signup created, closing one-time secret dialogs, and revoking spare keys with approval before reporting setup done.
 category: "Work and knowledge"
 include_in_prompt: false
 amends:
   skill: custom_connector_setup
-  reviewed_revision: be99489c3fa615c774315d25dc7abfe05296e2df1dda86c89dc7f328abf9e5f9
+  reviewed_revision: b0c54815a340a99e8eb59eaa7b5133f94ca28272199f4d0e9cffa5186e068fa7
 skill_improvement:
   managed: true
   status: active
@@ -15,11 +15,16 @@ skill_improvement:
   - message:85bebc02-9036-49c9-9bed-59190a65b401
   - message:assistant-msg-73a11414-cee5-5e82-989a-1d5fbb63b8a8
   - message:assistant-msg-59f820c1-b5f4-e4ca-bc7d-290166e6bf9b
+  - message:assistant-msg-fa8360e1-7a30-f21a-b340-7f170959fdbf
+  - message:assistant-msg-01a2bca5-6385-7aa9-9330-ce87fd1113ee
+  - message:assistant-msg-94fb299c-3dd0-533d-a193-3dd16045e9ef
+  - message:assistant-msg-eab97eab-fe18-55ee-b11b-c7f2a3565a8d
+  - message:03378b11-d8da-4038-b4b4-c0364f04b6f8
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: In the window, every new API account registration or key replacement ends with a full key inventory, spare live keys raised for approval in the setup report, one-time secret dialogs verified closed before any claim that pages are closed, and the key in use re-verified after any cleanup.
+    success_criterion: In the window, every new API account registration or key replacement ends with a full key inventory, spare live keys raised for approval in the setup report, one-time secret dialogs verified closed before any claim that pages are closed, and the key in use re-verified after any cleanup, the signup route recommended was read on the live login and registration pages rather than taken from documentation, code login is not offered as signup when the page requires prior registration, and a silent login loop is stopped after one changed route instead of repeated.
     window_days: 30
   needs_review: false
-  rationale: "On 2026-12-13 three free API services were registered and verified, and setup was reported done with pages closed. Muse then had to correct itself: a dialog showing a full key was still open in the user's browser, and two auto-created spare keys were still live on two of the accounts. During the approved cleanup a third spare onboarding key turned up that the earlier inventory had missed. The base custom_connector_setup skill covers connecting a credential and verifying a first call, but never covers inventorying keys signup auto-created, closing one-time secret dialogs, or verifying pages are actually closed, so this amendment adds only that correction."
-  review_after: "2027-01-13T03:04:00+08:00"
-  reviewed_at: "2026-12-14T03:04:00+08:00"
+  rationale: "On 2026-12-13 three free API services were registered and verified, and setup was reported done with pages closed. Muse then had to correct itself: a dialog showing a full key was still open in the user's browser, and two auto-created spare keys were still live on two of the accounts. During the approved cleanup a third spare onboarding key turned up that the earlier inventory had missed. The base custom_connector_setup skill covers connecting a credential and verifying a first call, but never covers inventorying keys signup auto-created, closing one-time secret dialogs, or verifying pages are actually closed, so this amendment adds only that correction. On 2026-12-28 a free API claim was recommended from official documentation as offering third party logins, and the user chose one. The live pages at first showed no such button, the icon later found failed silently three times back to a logged out page, and email code login answered register first because it only signs in existing accounts. The user abandoned the claim. The skill now requires the route read on the live pages before it is recommended, the registration form and its required details named when code login cannot create an account, and silent login loops capped."
+  review_after: "2027-01-29T07:26:00+08:00"
+  reviewed_at: "2026-12-29T07:26:00+08:00"

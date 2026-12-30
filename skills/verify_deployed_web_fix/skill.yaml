@@ -1,6 +1,6 @@
 name: verify_deployed_web_fix
 title: Verify a deployed web fix
-description: Verify a fix or update to a web page, game or Space on the live copy the user will open, with regression checks on the entries and branches the change touches, before reporting it done.
+description: Verify a fix or update to a web page, game or Space on the live copy the user will open, with regression checks on the entries and branches the change touches, regenerate scan codes under unique filenames so a cached image never reaches the user, and measure observable live state before calling a value unfindable or reporting it done.
 category: "Work and knowledge"
 include_in_prompt: true
 skill_improvement:
@@ -17,11 +17,19 @@ skill_improvement:
   - message:assistant-msg-01a26c45-e93c-7a3d-bd7a-a00e6c90d4e5
   - message:730d373e-8b50-4192-aced-467eee0148ff
   - message:8e08b25a-821a-4a95-a480-a8fab07f4751
+  - message:5e0e6d54-27a2-4149-ad37-860555d31f81
+  - message:51654d27-3fa0-4d50-a6b0-c91b014aa010
+  - message:assistant-msg-01a2b27a-8bba-7bda-9919-838f1b299d3f
+  - message:1a76283a-ff35-446a-aa49-e7ee46b9e09d
+  - message:60accf6a-a0f3-4d98-9214-b95631cb3ee3
+  - message:assistant-msg-01a2bccb-251a-78cc-a77f-9fa450bab90b
+  - message:fde09179-6f0d-4a8e-845e-55396c9eaf1b
+  - message:assistant-msg-01a2bccc-6812-716e-a4a9-fb8643f2a10d
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: In the window, every reported web fix or update names what was tested on the live copy the user opens, and no fix reported as done is followed by the user showing the same behavior unchanged on that live copy. A fix that could not be exercised live is reported as untested rather than done.
+    success_criterion: In the window, every reported web fix or update names what was tested on the live copy the user opens, and no fix reported as done is followed by the user showing the same behavior unchanged on that live copy. A fix that could not be exercised live is reported as untested rather than done. Every regenerated scan code reaches the user under a unique filename with superseded images deleted, its generation time and expiry stated, and completion confirmed on the service side before the channel is reported restored, and a value missing from documentation and configuration is measured from observable live behavior, reported as a timed snapshot, before anything is called unfindable.
     window_days: 30
   needs_review: false
-  rationale: "On 2026-12-12 a Christmas tree rotation fix was reported repaired and synced to GitHub Pages, and the user replied that it still did not rotate, then clarified the online copy did not rotate. The same day a game navigation change went through several reported updates while the user still saw a modal instead of a page, then said it still had not changed and asked for basic functions to be tested before deploying, and then asked that later changes consider the places they might affect. Local state, a push, an HTTP 200 and a correct title were repeatedly treated as proof, while the copy and behavior the user actually opened were not exercised. No shipped skill covers deployed web fix verification, so this skill adds that method. It recurred on 2026-12-13 when a synced dialog change shipped with its button text swallowed by malformed markup and the user asked whether it had passed testing, because the test had checked the dialog existed rather than reading its button text, and a settlement panel then showed an empty first line. The skill now requires reading rendered visible text, scanning for empty controls and blank rows, and enumerating similar scenes that share a template."
-  review_after: "2027-01-13T03:04:00+08:00"
-  reviewed_at: "2026-12-14T03:04:00+08:00"
+  rationale: "On 2026-12-12 a Christmas tree rotation fix was reported repaired and synced to GitHub Pages, and the user replied that it still did not rotate, then clarified the online copy did not rotate. The same day a game navigation change went through several reported updates while the user still saw a modal instead of a page, then said it still had not changed and asked for basic functions to be tested before deploying, and then asked that later changes consider the places they might affect. Local state, a push, an HTTP 200 and a correct title were repeatedly treated as proof, while the copy and behavior the user actually opened were not exercised. No shipped skill covers deployed web fix verification, so this skill adds that method. It recurred on 2026-12-13 when a synced dialog change shipped with its button text swallowed by malformed markup and the user asked whether it had passed testing, because the test had checked the dialog existed rather than reading its button text, and a settlement panel then showed an empty first line. The skill now requires reading rendered visible text, scanning for empty controls and blank rows, and enumerating similar scenes that share a template. On 2026-12-26 a login QR code was regenerated twice under the same filename as the expired one. The server still showed the new code waiting while the user kept scanning the cached expired image, and only a uniquely named file got through. The user then asked for the cache cleared so the next code would not arrive expired. The skill now requires a unique filename and deletion of superseded images for every regenerated scan target, generation time and expiry stated with it, server state checked before a code is called expired, and service side completion confirmed before restoration is reported. On 2026-12-28 the user asked how two browser network exits differ and then for their configuration. Muse searched documentation, local configuration and the window list, reported the parameters unfindable, and the user showed a screenshot of another session that had simply measured the exit through an IP lookup page. Muse admitted it had stopped after the documentary routes and only then measured both exits. The skill now requires measuring observable live behavior before calling a value unfindable, reported as a session snapshot apart from unexposed configuration."
+  review_after: "2027-01-29T07:26:00+08:00"
+  reviewed_at: "2026-12-29T07:26:00+08:00"

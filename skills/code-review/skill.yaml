@@ -1,0 +1,5 @@
+name: code-review
+title: code-review
+description: 双轴代码审查（规范+规格）（mattpocock/skills 选装）
+category: "Work and knowledge"
+include_in_prompt: true

@@ -34,6 +34,20 @@
 
 - Close the pages you opened for the task once the result is extracted, unless the user asked to keep one open. Do not leave test pages sitting in the user's browser.
 
+## Regenerate a code or image the user must scan
+
+- Give every regenerated QR code, login code image or similar scan target a unique filename with a timestamp or random suffix, and delete the superseded images before sending the new one. Reusing the same filename lets the chat client serve the cached earlier image, so the user scans an expired code while the server still shows the new one waiting.
+
+- State the generation time and the expiry window with the image, and check the server side state before calling a code expired. A user report of expired plus a server state of waiting points at a stale image reaching them, so regenerate under a new name instead of resending the same file.
+
+- Confirm the scan or login actually completed on the service side before reporting the channel restored, and remove the code images once it has. A delivered image is not a completed login.
+
+## Measure observable state before saying it cannot be found
+
+- When documentation, local configuration and settings lists do not expose a value, measure what the running thing observably does before reporting it unfindable. A browser exit that shows no configuration still reveals its public address, place, operator and timezone through an IP lookup page opened in that browser, and a service with no documented status still shows its state when exercised.
+
+- Report the measured fields as a snapshot of that session, with the time and route measured, and separate them from configuration that stays unexposed. Another session measuring different values does not contradict the snapshot, and an unmeasured guess about fixed values is not a finding.
+
 ## Report the result
 
 - Name what you tested, where you tested it and which version is live. Keep the claim exactly as wide as the test that supports it.

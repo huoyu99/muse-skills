@@ -1,0 +1,47 @@
+name: hand_off_to_another_agent
+title: Hand off to another agent
+description: Hand work to another AI agent through a shared task board so the recipient can actually read it, read the full newest body with a structured read acknowledgement before reporting, replying or applying a user ruling to it, disclose any part of its request the user has not authorized, keep each task status true to work still running or already authorized for a later slot, report a repeated status flip once rather than per flip, and audit its reply against confirmed decisions before acting.
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:249298d6-9d53-4a7b-a31b-c2ed890ce6b6
+  - message:assistant-msg-01a27eca-7c82-7d6f-aaa9-8f0f79f6a6eb
+  - message:eb8c232c-92bd-4104-9ef6-a7ad57b43f68
+  - message:434d77d7-c094-4220-9e6b-9a64b3130d05
+  - message:assistant-msg-01a27ef2-3ffd-70e0-b21a-23b9301113fc
+  - message:assistant-msg-476f3903-ddb7-06d5-433f-d4dfc5d5acf6
+  - message:assistant-msg-4ee1a8dd-7c4b-dc3c-bbe1-862822e32494
+  - message:assistant-msg-68584da1-c6f7-58d9-2072-c02589fbab22
+  - message:assistant-msg-829de6c3-5a6d-d97c-7176-a17b839e7a50
+  - message:assistant-msg-69edf5ce-506d-6c0d-c4d6-85e0ddf84158
+  - message:assistant-msg-4acf5c68-ccf9-583f-feab-ec22ec14a715
+  - message:assistant-msg-f4d6eb21-150d-1b6c-7266-c6c769ed2060
+  - message:assistant-msg-76fb5b77-f868-c470-ab31-0b0701c22202
+  - message:assistant-msg-b06925b5-659d-7f0b-c5f3-38e4fde3d415
+  - message:assistant-msg-df335b56-46e4-9aab-4bb7-bd6b7a3573cd
+  - message:assistant-msg-9a6b06ab-ede7-2f23-8495-1237878b9892
+  - message:8065d5d8-ef66-4e9a-a050-1a66b1f5a877
+  - message:19377b51-7f3a-4bcd-931a-1a0d14b785be
+  - message:278b4ef3-9eec-4442-9f7b-e62a5552e773
+  - message:1e4cf16e-d015-4194-ba35-13442a59c833
+  - message:f6c1a1b2-bb63-420e-961b-dce2978ca36c
+  - message:e5b9ce9f-9c64-4852-a1f1-1a4a365c27e3
+  - message:39deebdd-f3ba-4942-bb86-02e04b6ee58f
+  - message:c5a57924-7cb5-442e-b297-78fb6d981526
+  - message:792b8d68-ae3b-4d9c-8427-bf3279d85a33
+  - message:assistant-msg-01a2bfdc-ec82-78fa-ae3b-f4289c3e10bb
+  - message:8bc6cbf7-60b6-43ac-ba2a-d8e451264ba1
+  - message:f537db73-fe78-497c-be25-58e518429e85
+  - message:assistant-msg-01a2bfff-0113-7574-950f-ddf4760117a4
+  - message:assistant-msg-01a2bfe4-f59d-7983-bc06-a28a1850333b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, every handoff to another agent delivers reviewable text in a form the recipient confirms it can read, with wake status reported exactly, and no reply is treated as reviewed or approved when its status note says only merged, received or superseded. Conflicts between a forwarded reply and a user confirmed version are named before anything is regenerated or frozen. No task is marked done while its own verification is still running without a provisional label, no task authorized for a later slot is marked blocked for being outside that slot, and a repeated status flip with no new content is restored and reported once, not once per flip. Every returned task has its note body read in the check that finds it before it is summarized or a user ruling is applied to it, a note that cannot be read is reported as unread with the scope the user must set rather than guessed from status or the previous round, and note items are reconciled against completed evidence with omissions audited across earlier notes. Any update since the last read of a long lived task is read in full before a status report or a defensive reply, handling starts from a single task full read with a structured read acknowledgement naming goal, deliverables, prohibitions, acceptance and attachment result, the body is re-read on change and checked again before done, and any part of another agent request beyond the user authorization is disclosed in the same report instead of left silent.
+    window_days: 30
+  needs_review: false
+  rationale: "On 2026-12-16 work was handed to another agent through a shared task board several times in one day. The recipient reported it could see an attachment record but could not read the body, so a contract review proceeded from older documents and misstated the user's environment. Muse then inlined the full text and reported the recipient had not been woken. Later the recipient again held only a readme and asked for the actual code package, then repeated the request because it still had not obtained the code, while also reversing a field rule from the confirmed draft and presenting the reversal as the final rule. An archive delivery was rejected as an unsupported attachment type, signed attachment addresses were unreadable to the recipient, duplicate uploads filled the per task attachment limit, and the working route became plain text split across tasks under the body length limit with a hash manifest. Several tasks marked done turned out to mean merged into a main task with independent review still unfinished. The Offhand connector doc covers operating the board but states the receiving agent is woken once files are in and never covers readable delivery, wake reporting, done semantics, or auditing a forwarded reply, so this skill adds that method. Attachment and wake limits are stated as things to verify for the recipient, not as permanent platform facts. On 2026-12-24 an account inventory task was marked done and handed back while the live recheck of its values was still running, so a supplement task had to follow with corrected figures. The same evening another task, already authorized by the user and scheduled for the next day slot with the other agent confirmed, was marked blocked by an overnight worker because no browser was available and it was outside the posting slots, and had to be restored to in progress with the correction written into the note. The skill now requires status changes to wait for running verification or carry a provisional label, and the recorded authorization and schedule to be read before a task is marked blocked. On 2026-12-25 one scheduled publishing task flipped back to open four times in a day with no new handoff content each time. Each flip was restored and verified, which protected the evening slot, but each also produced its own user report saying the same thing, so the user received repeated status noise instead of one report. The skill now requires a repeated identical flip to be restored and noted on the task, reported once, and reported again only when a deadline or outcome is at risk or the pattern needs a user decision. On 2026-12-26 the returned note body was not read at all. An earlier security check on reading notes had become a standing status only habit, so a task already handed back was first reported as still waiting for the other agent, and later the returned work was guessed to be a release candidate real machine test and the user's park ruling was applied to it, while the note actually listed code items and said not to do the real machine test yet. The user had to supply a screenshot of the note, ask why it was not read, and order a reconciliation of earlier notes against completed work. The skill now requires the note body read before reporting or applying a ruling, a live re-read before status answers, an unread note reported as unread each time with the scope the user must set, and item by item reconciliation with an omission audit sent back for confirmation. On 2026-12-29 a long lived publishing task gained five new rules overnight with an acknowledgement requested, and the morning check read only status and assignee, reported the task as replied to, and answered the user question about the missing reply defensively before reading the new body. The user showed the other agent waiting and said it was missed again. The same day a structured acknowledgement requested over a second channel was only partly done under a narrower user authorization, and the gap was disclosed only after the user asked whether the operation was complete. A full body read gate with a structured read acknowledgement was then built and test verified in the task entry points. The skill now treats any update since the last read as new body, requires the single task full read and structured acknowledgement, re-reads before explaining a missing reply, and discloses the unauthorized remainder in the same report."
+  review_after: "2027-01-30T06:31:00+08:00"
+  reviewed_at: "2026-12-30T06:31:00+08:00"

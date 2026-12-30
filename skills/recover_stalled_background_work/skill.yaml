@@ -1,0 +1,38 @@
+name: recover_stalled_background_work
+title: Recover stalled background work
+description: Bound every external script, notification send and polling loop with a timeout, notice dispatched work that has gone inactive, verify its real state before reporting it as waiting, message the user at once when only their decision or approval can unblock work instead of leaving it in a note, park an approval that times out without blocking other work, report each solved item as it lands, and recover by rerouting without repeating what already took effect.
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:44e8260f-b3a2-4244-8054-db973ebcb3ea
+  - message:assistant-msg-01a2b6d1-863b-7603-b433-639beee88827
+  - message:assistant-msg-01a2b6d2-02c3-720a-88e5-56c93a2656bc
+  - message:c1b02e54-20b4-411e-ad23-1af8d5d3a4ef
+  - message:assistant-msg-01a2b6d2-70a0-791b-97a5-33dd0b26fd66
+  - message:d294ea6c-048d-4d0c-83ff-415ad680dba1
+  - message:assistant-msg-01a2b7ce-34e2-70ce-af70-94c592997503
+  - message:986b35ef-5620-40a1-bb83-597bd71526bd
+  - message:assistant-msg-01a2b7eb-a94f-768d-a665-9091135dce3d
+  - message:5870254b-f70f-437f-8c85-c62b024290ac
+  - message:assistant-msg-01a2b7eb-f704-7a5c-a9f2-87b024203eaf
+  - message:1cc03682-aec5-45ad-b259-f4c4c46f457d
+  - message:assistant-msg-01a2bd31-6a57-7c99-91c5-dbf32d8e7281
+  - message:20d1e176-2ec5-4aaa-bdef-7eca78a3f24e
+  - message:320c5683-a457-434e-aa2f-600c7e10cd23
+  - message:80d4d1fc-a50c-4d2a-b635-a91d5d79af17
+  - message:assistant-msg-01a2bf6b-4378-7e44-b09b-6f605d21bfac
+  - message:9d16169a-d97c-47cb-8335-36100424466a
+  - message:assistant-msg-01a2bfd2-6510-78dd-8876-90b01a864e4c
+  - message:69e311e0-bd4a-4dcf-a07d-d0ce9c50531a
+  - message:8a5c4abc-5ddf-41f3-901c-5edf2d125a03
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, every external script, notification send and polling loop runs with a timeout and an attempt cap, side steps never block the main work, dispatched work inactive for about ten minutes is checked and reported by Muse before the user has to ask, no stalled task is reported as waiting on CI, a review or an approval without a fresh state check, and recovery establishes what already took effect before restarting anything, an approval the user lets time out parks only its own step while other work continues, each solved item is reported as it lands when incremental reports were asked for, and a signoff record is never reported as processing. Work stopped on a user decision, approval or scope ruling is messaged to the user in its chat in the same turn with the exact decision named, never left only in a task note, a blocked status or an unseen approval card for the user to discover.
+    window_days: 30
+  needs_review: false
+  rationale: "On 2026-12-27 dispatched work stalled three times in one day and the user found each stall first. A fix task hung for about an hour on a notification send with no timeout while Muse reported it as waiting for CI that was not running, and the user asked whether it would stay stuck forever if they did nothing. The same send script then hung a second task for nearly two hours, and later a CI polling script with a wrong exit condition spun for twenty minutes after the run had already failed, drawing the same question again. Muse admitted the root was dispatching work and then not watching it. No shipped or learned skill covers bounding waits, noticing inactivity, or verifying state before reporting work as waiting, so this skill adds that method. On 2026-12-28 the user found a task holding only a signoff record and asked whether it was being processed at all, then ruled that each solved problem be reported as it is solved and that an approval they let time out means doing other work instead of blocking. The skill now parks only the approval gated step, continues independent work, reports solved items incrementally when asked, and treats a signoff as no evidence of processing. On 2026-12-29 work needing the user decision sat blocked in a note overnight and the user asked why no message had notified them, and hours later an approval need again reached the user only through their own screenshot, drawing the same correction a second time that morning. A signoff only task and an is it being processed question recurred the same day. The skill now requires a same turn message in the work chat naming the exact decision, options and what is parked, and treats a note, blocked status or unseen card as no notification at all."
+  review_after: "2027-01-30T06:31:00+08:00"
+  reviewed_at: "2026-12-30T06:31:00+08:00"

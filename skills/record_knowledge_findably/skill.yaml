@@ -1,0 +1,34 @@
+name: record_knowledge_findably
+title: Record knowledge so it can be found again
+description: Check the user's knowledge base for existing coverage before recording, so no duplicate summary is added over detailed records, then record an entity so a search by its name finds its own card, linked by hyperlink from the registry and index, and read back before reporting it recorded.
+category: "Work and knowledge"
+include_in_prompt: false
+amends:
+  skill: knowledge_organization
+  reviewed_revision: af966924f57e307cbcdef3876e139023b4e8ea2954495c1b518d6fe28b3dfe3d
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:02261d0b-81b7-408a-ba8a-420fc017b351
+  - message:33643f8f-0dfd-4cea-9aff-07546c2c4854
+  - message:assistant-msg-01a2bcff-ed40-7294-a447-75494af4afc1
+  - message:1dcd8ad9-fd33-4563-b29c-a18613e494a9
+  - message:44525873-6cb0-4157-80da-a72e8b9a02ea
+  - message:bbaa07c3-3f32-4da4-8baa-0cefb979f43a
+  - message:5b76520a-8463-44ea-abaf-adddc9d12cf0
+  - message:a1c11227-c9cf-4fe3-ad39-ebacddceae05
+  - message:assistant-msg-01a2bd37-d5b3-7f64-a0e4-7af6c3a3c124
+  - message:143ef05e-e472-489e-943d-b28537ef4795
+  - message:assistant-msg-01a2c10f-15f4-7f85-aae2-d8c170eeb0a3
+  - message:03d42e45-0b61-4bf8-bed0-990afa7b151c
+  - message:assistant-msg-01a2c11b-5364-72bf-8719-ca5c8cdc4180
+  - message:64df483c-2ecd-4c52-8148-c9c45a9a9417
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, every entity recorded in the user's knowledge base is findable by a search for its name, has its own card when the collection keeps cards, is hyperlinked from the registry and index, and is read back before being reported recorded, while fields the user said to leave unrecorded stay unrecorded and unchased, and existing coverage is searched and read before writing so no duplicate summary is added over records that already hold the content in detail.
+    window_days: 30
+  needs_review: false
+  rationale: "On 2026-12-28 registered platforms were recorded in the user's knowledge base with their accounts and reported done. The user then asked why one platform had no record, since it existed only as a registry row and appeared in neither the index nor the tool page, so a name search missed it. Asked whether it had a searchable card of its own, the answer was no, and the user ordered one built, then a separate card for another platform, then the registry names made hyperlinks that click through to each card, which required creating three more missing cards. The base knowledge_organization skill covers finding notes, adding to them in their structure and organizing a collection, but never tests whether a new record is findable by name or linked from where the user starts, so this amendment adds only that correction. On 2026-12-29 a design freeze archive was added and reported recorded without checking existing coverage, and the user ordered related content checked and duplicates deleted. Four detailed archives from the day before already held the same content, the new record was a summary with nothing new, and it was deleted on the user ruling. The skill now requires searching entity, topic and date and reading existing coverage before writing, updating or linking existing records instead of duplicating them, and naming what already existed in the report."
+  review_after: "2027-01-30T06:31:00+08:00"
+  reviewed_at: "2026-12-30T06:31:00+08:00"

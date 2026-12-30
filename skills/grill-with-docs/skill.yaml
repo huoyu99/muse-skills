@@ -1,0 +1,5 @@
+name: grill-with-docs
+title: grill-with-docs
+description: 追问打磨方案并产出 ADR/术语表（mattpocock/skills 选装）
+category: "Work and knowledge"
+include_in_prompt: true

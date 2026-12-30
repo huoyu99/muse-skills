@@ -1,22 +1,32 @@
 {
- "generated_at": "2026-12-15 09:46 UTC",
- "file_count": 721,
- "total_bytes": 10018351,
+ "generated_at": "2026-12-30 14:43 UTC",
+ "file_count": 746,
+ "total_bytes": 10016305,
  "files": [
   {
    "path": "README.md",
-   "bytes": 5375,
-   "sha256": "40b7b5617abe5b4221eba24c77783c1907dcb04e3354cc0dae7dfeadd50d14e7"
+   "bytes": 6470,
+   "sha256": "0a63a17df02239270d97652b0456a5774531e8f684a8baff0749c6de7b058c32"
   },
   {
    "path": "skills/clean_up_new_api_account/SKILL.md",
-   "bytes": 2633,
-   "sha256": "d91f1c67837f69598081eb3c7a73977d71f7e57132d9a5065e4076356b8a5528"
+   "bytes": 3677,
+   "sha256": "d950551738dc00839809e0ec7c4bbe5c8f352148948869d249cbb5f654f37a8f"
   },
   {
    "path": "skills/clean_up_new_api_account/skill.yaml",
-   "bytes": 1989,
-   "sha256": "d6f977dd5b61bed1b1f187dabe23c7750d05da4cb47f7bd95b071be4ad4d7662"
+   "bytes": 3208,
+   "sha256": "ce29b8c9737e8f13838af1c9a120c196318f5609169a54383c47ba8d1901605f"
+  },
+  {
+   "path": "skills/code-review/SKILL.md",
+   "bytes": 6937,
+   "sha256": "da3a5183cb8e2504f44e4d9edf34f7808e0f758f8970fec6550ed44f55f9102c"
+  },
+  {
+   "path": "skills/code-review/skill.yaml",
+   "bytes": 173,
+   "sha256": "9297a898ae42945593c95ec6ddcbb26ccd6831c96eb4d6ba4dfa08493046a5f8"
   },
   {
    "path": "skills/defect-discovery/PROCEDURE.md",
@@ -132,6 +142,26 @@
    "path": "skills/game-ui-frontend/references/frontend-prompts.md",
    "bytes": 3712,
    "sha256": "3485139464cb56670bbdaef5f65bb0c657fc27b4c7106723005f5fe79aed0368"
+  },
+  {
+   "path": "skills/grill-with-docs/SKILL.md",
+   "bytes": 512,
+   "sha256": "c958a720166a2b1bc38ef64f264ff955a56219bd037b3b2eca16f498d66ac465"
+  },
+  {
+   "path": "skills/grill-with-docs/skill.yaml",
+   "bytes": 185,
+   "sha256": "c191d8b1fa625fadefcaf816c18d53f4518a130e11ab3b4aab3a5109d699c999"
+  },
+  {
+   "path": "skills/hand_off_to_another_agent/SKILL.md",
+   "bytes": 8399,
+   "sha256": "36d93d8d12676fa9d8e90a1f3f1813ef9289c03a31f40f1f744df27d66834978"
+  },
+  {
+   "path": "skills/hand_off_to_another_agent/skill.yaml",
+   "bytes": 8510,
+   "sha256": "358ba174e384f3a8acd8f7cd3fa6a141f41871214dbf617afa5d981da66d7c21"
   },
   {
    "path": "skills/huashu-nuwa/SKILL.md",
@@ -774,9 +804,14 @@
    "sha256": "08a7c18ef844657c12fbced40f19b6f176977079e8fc8a2765506fa8ce48c300"
   },
   {
+   "path": "skills/huashu-nuwa/examples/trump-perspective/references/research/03-expression-dna-detail.md",
+   "bytes": 8653,
+   "sha256": "6b01d19af3ae4cbe034139fe05274e054183459419e2ad36cca5d6a1e422bf28"
+  },
+  {
    "path": "skills/huashu-nuwa/examples/trump-perspective/references/research/03-expression-dna.md",
-   "bytes": 54113,
-   "sha256": "beecd2ffeae92344fc7707140de5c1ea16ca0482a5e7de2ae59c6d7fde401e45"
+   "bytes": 10921,
+   "sha256": "64a0fccba05587aea1ee9e3fc7fd5762bfb7b9051a05376ced3e73c7464afdfd"
   },
   {
    "path": "skills/huashu-nuwa/examples/trump-perspective/references/research/04-external-views.md",
@@ -785,13 +820,13 @@
   },
   {
    "path": "skills/huashu-nuwa/examples/trump-perspective/references/research/05-decisions.md",
-   "bytes": 73850,
-   "sha256": "e92212742b7260530e3207354085469be3d0a19ef03aea2b815beb1292d6468b"
+   "bytes": 12032,
+   "sha256": "0df6e7e3f1fe45585dc0c135b4458463e12afd0e80c3aecd6d5747a9a0fab407"
   },
   {
    "path": "skills/huashu-nuwa/examples/trump-perspective/references/research/06-timeline.md",
-   "bytes": 70727,
-   "sha256": "9487a9ae848c7f4cc921cff664873034de8b84116ab6c938150b55d99f5f086b"
+   "bytes": 9368,
+   "sha256": "f8eed228aec978ca376e29e6c487230d2ce75b03b66393253e5d9d9b7cd6e9d6"
   },
   {
    "path": "skills/huashu-nuwa/examples/x-mastery-mentor/FIDELITY.md",
@@ -999,6 +1034,16 @@
    "sha256": "3850d0c134d6c0b59c0f57c6231dcc8f9ff0b11d3482c326456eb1e7a31fec57"
   },
   {
+   "path": "skills/huashu-nuwa/trump-decisions-detail.md",
+   "bytes": 31477,
+   "sha256": "2b68ec66b51bd25435bfdcf6e2ecf3bd0047fefcd81bf435a87507015f1294b1"
+  },
+  {
+   "path": "skills/huashu-nuwa/trump-timeline-detail.md",
+   "bytes": 12626,
+   "sha256": "293a669989396f55328cda7e6bbaa1d953471c9746ba1bd1ea47edb4b186f5bc"
+  },
+  {
    "path": "skills/identify_unknown_recording/SKILL.md",
    "bytes": 2108,
    "sha256": "4dfe27b9f98f5380c17d0df47ca73419e7da50fd7235796907c9f7dae86b9c1b"
@@ -1007,6 +1052,16 @@
    "path": "skills/identify_unknown_recording/skill.yaml",
    "bytes": 1976,
    "sha256": "5313b6711e54bbcbfef336c4a7dfd8a144bdd98fe6a88abbe1471d1729cedd25"
+  },
+  {
+   "path": "skills/knowledge-map/SKILL.md",
+   "bytes": 4104,
+   "sha256": "09b6263a509f3b56807ad6d6a12547880f8d90c9635d207b01ce45f64fa75ddb"
+  },
+  {
+   "path": "skills/knowledge-map/skill.yaml",
+   "bytes": 356,
+   "sha256": "b2ffcbe1f5f261bd9ab76fc2504b751569e624ea138cd871ea93ef3b1b26772b"
   },
   {
    "path": "skills/last30days/SKILL.md",
@@ -1989,6 +2044,16 @@
    "sha256": "84c67104874856ebe0faa063345d4c3f042fd4ba17e8b76b15f18680ce2d1767"
   },
   {
+   "path": "skills/learn_platform_before_autonomous_posting/SKILL.md",
+   "bytes": 13255,
+   "sha256": "e8e3c74b0950a75c64db1dcb745ed7abbe6e8b6396cb2111573edb5ce61e9266"
+  },
+  {
+   "path": "skills/learn_platform_before_autonomous_posting/skill.yaml",
+   "bytes": 12252,
+   "sha256": "a86e10512d7883db98b7e03a252fcf28da5a4ebf8f98619c263343322476aea1"
+  },
+  {
    "path": "skills/muse-active-learning/SKILL.md",
    "bytes": 3603,
    "sha256": "e4dad84003a1db2dbef5ab0dcff56448383de00eed920e09f991532a9557f87c"
@@ -1997,6 +2062,26 @@
    "path": "skills/muse-active-learning/templates/方法.md",
    "bytes": 858,
    "sha256": "4059e5d34630adf8dd112e42ff17237c8e02a6b8ff7009ee314ba76a9f16e4db"
+  },
+  {
+   "path": "skills/prototype/LOGIC.md",
+   "bytes": 6036,
+   "sha256": "f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9"
+  },
+  {
+   "path": "skills/prototype/SKILL.md",
+   "bytes": 2868,
+   "sha256": "3fb740f1031b26c40d1cfc6dd3441715cb03b4508543e2b6fe9c1234d84c47a8"
+  },
+  {
+   "path": "skills/prototype/UI.md",
+   "bytes": 6913,
+   "sha256": "723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3"
+  },
+  {
+   "path": "skills/prototype/skill.yaml",
+   "bytes": 165,
+   "sha256": "fedc4962742ac4771eaf33af2ca807d396f219632c4d5587a1f537794f2d7cd7"
   },
   {
    "path": "skills/react-best-practices/README.md",
@@ -2342,6 +2427,26 @@
    "path": "skills/react-best-practices/rules/server-serialization.md",
    "bytes": 996,
    "sha256": "f4c7d68b29c82381baad059c4a7f09e868e71ec9c3115a26ad3ae7d24c0dfe1f"
+  },
+  {
+   "path": "skills/record_knowledge_findably/SKILL.md",
+   "bytes": 2558,
+   "sha256": "ba3f0d9a91a92b138116b0d523dc31409cdb2c5e260a3a3519e5aff0c9cd747d"
+  },
+  {
+   "path": "skills/record_knowledge_findably/skill.yaml",
+   "bytes": 3443,
+   "sha256": "6fb6970d4dabeb9aec8eeec5d2caf1248c59216cb90dee211a05b426a1bcd1a8"
+  },
+  {
+   "path": "skills/recover_stalled_background_work/SKILL.md",
+   "bytes": 4465,
+   "sha256": "4295b9de090ca62673a7a3288b32c3be00f6c21b5feb9c82c45625860d2c4ec5"
+  },
+  {
+   "path": "skills/recover_stalled_background_work/skill.yaml",
+   "bytes": 4700,
+   "sha256": "80d0fdbdab7449443adb5f136cb12daccde01bc8b9fc18ba9611edff992adb83"
   },
   {
    "path": "skills/scrapling-official/LICENSE.txt",
@@ -2774,29 +2879,49 @@
    "sha256": "75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8"
   },
   {
+   "path": "skills/tdd/SKILL.md",
+   "bytes": 4191,
+   "sha256": "cd56273b1d27e46b9b6f96cc3f826eb15ff5c8a5c1aa70c5b02e67996198b82e"
+  },
+  {
+   "path": "skills/tdd/mocking.md",
+   "bytes": 1481,
+   "sha256": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef"
+  },
+  {
+   "path": "skills/tdd/skill.yaml",
+   "bytes": 150,
+   "sha256": "6021629fa80af6da9a1d55dda75ac18b673974b42402c7a8d1768161be3b083e"
+  },
+  {
+   "path": "skills/tdd/tests.md",
+   "bytes": 2214,
+   "sha256": "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a"
+  },
+  {
    "path": "skills/verification-before-completion/SKILL.md",
    "bytes": 4125,
    "sha256": "ad6b5d6bababa3fbd7d244e37c7890a7d681bc32fbee56628dba029f1d1a4e16"
   },
   {
    "path": "skills/verify_code_before_push/SKILL.md",
-   "bytes": 4154,
-   "sha256": "d442ee231f4f0a20dd2ff5da3d48ef14951a694d6d82c3d83d4cff11aff16c34"
+   "bytes": 10360,
+   "sha256": "31676bc7fa0f3c4742853eecd4e2bc898f612fe5e856d746c504442b3a704554"
   },
   {
    "path": "skills/verify_code_before_push/skill.yaml",
-   "bytes": 1864,
-   "sha256": "940ed3ae3a13b1906054a321914500e60bac12bd0b74f4c34b44e10dc30aadd1"
+   "bytes": 6210,
+   "sha256": "9ddb2561decc3dd3cb27eea62a4955acf351954cad43f53c452c198e04a2027b"
   },
   {
    "path": "skills/verify_deployed_web_fix/SKILL.md",
-   "bytes": 4613,
-   "sha256": "14dc48175f563d99f0fca4fbd7292ab4a2eec55dcbced35cad4e69c5efa31faa"
+   "bytes": 6250,
+   "sha256": "63e38cf15fe6b02a415ce89731efbeacebe86547e2e7f1011f7244f97be22eca"
   },
   {
    "path": "skills/verify_deployed_web_fix/skill.yaml",
-   "bytes": 2616,
-   "sha256": "7ddd3a315a9f42f1cbfd92c7736c135e34e4e8f8595b7d2293e671e710f09bf8"
+   "bytes": 4769,
+   "sha256": "fc7722dfb94489c370ae3ceb5294de2effd20c5e0e0af7a41ba2a5ab6c7ec740"
   },
   {
    "path": "skills/verify_narrated_video/SKILL.md",

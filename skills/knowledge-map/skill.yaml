@@ -1,0 +1,5 @@
+name: knowledge-map
+title: 知识地图 Knowledge Map
+description: 把一个陌生领域做成四层知识地图（全局地图/知识清单/关联机制/行动路径），同时交付可视化 HTML 和可编辑 Markdown；触发词「知识地图：X」「我想了解X但不知道从哪问起」。
+category: "Work and knowledge"
+include_in_prompt: true

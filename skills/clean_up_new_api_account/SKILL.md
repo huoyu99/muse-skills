@@ -1,8 +1,16 @@
-# Clean up a new API account
-
-## Inventory every key the signup created
+# Register and clean up a new API account
 
 - Apply this correction alongside the base custom connector skill whenever you register a new account for the user, create its first API key, or replace a key during setup.
+
+## Verify the live signup route before recommending one
+
+- Open the actual login and registration pages and read the options they offer before recommending a route or asking the user to choose one. Documentation, a post or a tutorial can list third party logins the live page does not offer, or offer them only as small icons below the form, and a route recommended from docs alone sends the user down a path that may not exist.
+
+- Check whether a code login creates an account or only signs in an existing one. A page that answers register first to a code login has no code signup, so name the full registration form and the personal details it requires before the user commits to that route.
+
+- Cap silent login failures. When the same third party login returns to a logged out page with no error shown, try at most one changed route, then stop and report the observed loop with the remaining options instead of repeating the identical attempt. Confirm the signed in identity on the third party side before blaming the account.
+
+## Inventory every key the signup created
 
 - List every key on the account once the intended key is saved and verified, not only the one you created. Signup and onboarding flows often auto-create extra keys, such as unnamed, default or playground keys, and a second key created to work around a copy failure leaves the first one live.
 
